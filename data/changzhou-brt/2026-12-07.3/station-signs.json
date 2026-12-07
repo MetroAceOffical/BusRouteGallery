@@ -1,0 +1,634 @@
+{
+  "networkVersion": "2026-12-07.3",
+  "schedulesCheckedAt": "2026-12-07",
+  "scheduleSources": {
+    "web": "https://lbs.amap.com/api/webservice/guide/api-advanced/bus-inquiry",
+    "js": "https://lbs.amap.com/api/javascript-api-v2/guide/services/bus",
+    "method": "按方向 ID 对照高德 JS API。用 Web 服务复核其中 43 个空值方向和 B23 例外牌面方向。两种来源均按字段有效值录入，页面另行应用默认时间。"
+  },
+  "englishNameSources": {
+    "userReference": [
+      "沿江高铁武进站",
+      "太湖湾嬉戏谷",
+      "常州北站",
+      "信息学院"
+    ],
+    "CZIMT": "https://zt.czimt.edu.cn/czjdlxzs/CollegeProfile/list.htm",
+    "editorial": "其余站名为本展项英文译名或汉语拼音，不代表现场牌面的英语写法。"
+  },
+  "englishNames": {
+    "904医院": "No. 904 Hospital",
+    "万福桥": "Wanfu Bridge",
+    "三井桥": "Sanjing Bridge",
+    "三堡街小区": "Sanbaojie Community",
+    "三角场": "Sanjiaochang",
+    "上海大众外汽集团": "Shanghai Volkswagen Auto Group",
+    "东坡公园": "Dongpo Park",
+    "东安公交枢纽": "Dong'an Bus Hub",
+    "东横街健身路": "Dongheng St. / Jianshen Rd.",
+    "中凉新村": "Zhongliang New Village",
+    "中凉花园": "Zhongliang Garden",
+    "中吴大道丽华路": "Zhongwu Ave. / Lihua Rd.",
+    "中吴大道兰陵路": "Zhongwu Ave. / Lanling Rd.",
+    "中吴大道和平路": "Zhongwu Ave. / Heping Rd.",
+    "中吴大道和平路西": "Zhongwu Ave. / Heping Rd. West",
+    "中吴大道晋陵路": "Zhongwu Ave. / Jinling Rd.",
+    "中吴大道长江路": "Zhongwu Ave. / Changjiang Rd.",
+    "中吴大道青洋路": "Zhongwu Ave. / Qingyang Rd.",
+    "中吴大道龙游路": "Zhongwu Ave. / Longyou Rd.",
+    "中海·铂悦公馆": "Zhonghai - Boyuegongguan",
+    "丰泽路延政大道": "Fengze Rd. / Yanzheng Ave.",
+    "丰泽路环湖路": "Fengze Rd. / Huanhu Rd.",
+    "丰泽路菱香路": "Fengze Rd. / Lingxiang Rd.",
+    "丽丰苑": "Lifengyuan",
+    "丽华一村": "Lihuayi Village",
+    "丽华二村": "Lihua Village II",
+    "丽华路中吴大道": "Lihua Rd. / Zhongwu Ave.",
+    "乐山路辽河路": "Leshan Rd. / Liaohe Rd.",
+    "九洲豪廷苑北": "Jiuzhouhaotingyuan North",
+    "九洲金东方": "Jiuzhoujindongfang",
+    "五星星韵城": "Wuxingxingyuncheng",
+    "五角场新村": "Wujiaochang New Village",
+    "交通银行": "Bank of Communications",
+    "人民商场": "Renmin Shopping Center",
+    "人民路玉塘路": "Renmin Rd. / Yutang Rd.",
+    "会馆浜桥": "Huiguanbang Bridge",
+    "信息学院": "CZIT",
+    "兆丰花苑": "Zhaofeng Garden",
+    "公交三公司": "Bus Company No. 3",
+    "公交二公司": "Bus Company No. 2",
+    "兰园": "Lanyuan",
+    "兰陵路中吴大道": "Lanling Rd. / Zhongwu Ave.",
+    "兰陵路人民路": "Lanling Rd. / Renmin Rd.",
+    "兰陵路光华路": "Lanling Rd. / Guanghua Rd.",
+    "兰陵路劳动路": "Lanling Rd. / Laodong Rd.",
+    "兰陵路广电路": "Lanling Rd. / Guangdian Rd.",
+    "兰陵路延政路": "Lanling Rd. / Yanzheng Rd.",
+    "兰陵路聚湖路": "Lanling Rd. / Juhu Rd.",
+    "兰陵路长虹路": "Lanling Rd. / Changhong Rd.",
+    "凤凰名城": "Fenghuangmingcheng",
+    "凤栖路武南路": "Fengqi Rd. / Wunan Rd.",
+    "凤栖路海湖路": "Fengqi Rd. / Haihu Rd.",
+    "凤栖路西湖路": "Fengqi Rd. / Xihu Rd.",
+    "凤栖路龙潜路": "Fengqi Rd. / Longqian Rd.",
+    "凯旋城": "Kaixuancheng",
+    "前桥小区": "Qianqiao Community",
+    "劳动路广化街": "Laodong Rd. / Guanghua St.",
+    "勤业中学": "Qinye Middle School",
+    "勤业四村": "Qinyesi Village",
+    "勤业新村": "Qinye New Village",
+    "勤业路星湖路": "Qinye Rd. / Xinghu Rd.",
+    "勤业路盛麟路": "Qinye Rd. / Shenglin Rd.",
+    "勤业路长江路": "Qinye Rd. / Changjiang Rd.",
+    "北大街": "Beida St.",
+    "北庙桥": "Beimiao Bridge",
+    "北郊中学新北校区": "Beijiao Middle School, Xinbei Campus",
+    "华山公园": "Huashan Park",
+    "南京医科大学常州校区": "Nanjing Medical University, Changzhou Campus",
+    "南大街": "Nanda St.",
+    "南苑公交枢纽": "Nanyuan Bus Hub",
+    "博爱路晋陵路": "Boai Rd. / Jinling Rd.",
+    "卢西大桥东": "Luxi Bridge East",
+    "县直街": "Xianzhi St.",
+    "双塘桥": "Shuangtang Bridge",
+    "和平路延陵路": "Heping Rd. / Yanling Rd.",
+    "和平路文化路": "Heping Rd. / Wenhua Rd.",
+    "和平路鸣新路": "Heping Rd. / Mingxin Rd.",
+    "嘉新花苑": "Jiaxin Garden",
+    "嘉泽公交中心站": "Jiaze Bus Center",
+    "嘉泽幼儿园": "Jiaze Kindergarten",
+    "嘉泽新苑北": "Jiazexinyuan North",
+    "嘉泽状元坊东": "Jiazezhuangyuanfang East",
+    "圩塘渡口": "Weitang Ferry",
+    "地铁五星站": "Wuxing Metro Station",
+    "地铁新桥站": "Xinqiao Metro Station",
+    "地铁沿江城际站": "Yanjiang Railway Metro Station",
+    "地铁海棠路站": "Haitang Rd. Metro Station",
+    "坊前水产市场": "Fangqian Seafood Market",
+    "塔下村委": "Taxia Village Committee",
+    "大名路人民路": "Daming Rd. / Renmin Rd.",
+    "大学新村菜场": "Daxuexincuncaichang",
+    "大红旗路": "Dahongqi Rd.",
+    "大运河之星": "Grand Canal Star",
+    "天宁区法院": "Tianning District Court",
+    "天宁大饭店": "Tianning Hotel",
+    "天宁寺": "Tianning Temple",
+    "天宁教育小镇": "Tianning Education Town",
+    "天宁行政服务中心": "Tianning Administrative Services Center",
+    "太平桥路博爱路": "Taipingqiao Rd. / Boai Rd.",
+    "太湖中路桥": "Taihuzhong Rd. Bridge",
+    "太湖明珠苑": "Taihumingzhuyuan",
+    "太湖湾嬉戏谷": "Taihu Bay Joyland",
+    "太湖路华山路": "Taihu Rd. / Huashan Rd.",
+    "太湖路泰山路": "Taihu Rd. / Taishan Rd.",
+    "奔牛万家富": "Benniu Wanjiafu",
+    "奥体中心北": "Olympic Sports Center North",
+    "嫩江路长江路": "Nenjiang Rd. / Changjiang Rd.",
+    "安阳里小区": "Anyangli Community",
+    "定安路兰陵路": "Dingan Rd. / Lanling Rd.",
+    "定安路和平路": "Dingan Rd. / Heping Rd.",
+    "定安路花园街": "Dingan Rd. / Huayuan St.",
+    "富强村": "Fuqiang Village",
+    "富都小区": "Fudou Community",
+    "寨桥公交中心站": "Zhaiqiao Bus Center",
+    "小营前": "Xiaoyingqian",
+    "屠一道根艺藏珍馆": "Tuyidaogenyicangzhenguan",
+    "工业学院": "Changzhou Vocational Institute of Industry Technology",
+    "工人新村北区": "Gongren New Village North",
+    "市二院阳湖院区北": "Changzhou No. 2 Hospital, Yanghu Campus North",
+    "市儿童医院": "Changzhou Children's Hospital",
+    "市儿童医院西": "Shiertongyiyuanxi",
+    "市政务服务中心西": "Municipal Government Services Center West",
+    "常宝·奥体中心北": "Olympic Sports Center North",
+    "常州仁慈医院新院区": "Changzhourenciyiyuanxinyuanqu",
+    "常州北站": "Changzhou North Railway Station",
+    "常州卫校": "Changzhou Health School",
+    "常州大学武进校区": "Changzhou University, Wujin Campus",
+    "常州大学西太湖校区": "Changzhou University, West Taihu Campus",
+    "常州大学附属小学": "Changzhou University Affiliated Primary School",
+    "常州客运中心": "Changzhou Coach Center",
+    "常州德安医院": "Changzhou De'an Hospital",
+    "常州梳篦博物馆": "Changzhou Comb Museum",
+    "常州科教城": "Changzhou Science and Technology City",
+    "常州规划馆": "Changzhou Planning Exhibition Hall",
+    "常澄路龙栖路": "Changcheng Rd. / Longqi Rd.",
+    "常青村委": "Changqing Village Committee",
+    "广化桥": "Guanghua Bridge",
+    "广化街吊桥路": "Guanghua St. / Diaoqiao Rd.",
+    "广电路兰陵路": "Guangdian Rd. / Lanling Rd.",
+    "广电路花园街": "Guangdian Rd. / Huayuan St.",
+    "府东路环府路": "Fudong Rd. / Huanfu Rd.",
+    "府东路花园街": "Fudong Rd. / Huayuan St.",
+    "府北路长虹路": "Fubei Rd. / Changhong Rd.",
+    "康瑞世纪医院": "Kangruishiji Hospital",
+    "延政大道兰陵路": "Yanzheng Ave. / Lanling Rd.",
+    "延政大道凤林路": "Yanzheng Ave. / Fenglin Rd.",
+    "延政大道新秀路": "Yanzheng Ave. / Xinxiu Rd.",
+    "弘汇路弘德路": "Honghui Rd. / Hongde Rd.",
+    "弘诚路弘汇路": "Hongcheng Rd. / Honghui Rd.",
+    "弘诚路青柳路": "Hongcheng Rd. / Qingliu Rd.",
+    "张家村": "Zhangjia Village",
+    "怀德桥西": "Huaide Bridge West",
+    "怀德路延陵路": "Huaide Rd. / Yanling Rd.",
+    "怀德路白云路": "Huaide Rd. / Baiyun Rd.",
+    "怀德路邹傅路": "Huaide Rd. / Zoufu Rd.",
+    "怀德路龙江路": "Huaide Rd. / Longjiang Rd.",
+    "怡康花园": "Yikang Garden",
+    "恐龙城公交枢纽": "Dinosaur City Bus Hub",
+    "惠国路龙城大道": "Huiguo Rd. / Longcheng Ave.",
+    "戚墅堰火车站": "Qishuyan Railway Station",
+    "文化宫": "Culture Palace",
+    "新世纪商城": "Xinshijishangcheng",
+    "新丰桥南": "Xinfeng Bridge South",
+    "新北公交中心站": "Xinbei Bus Center",
+    "新北区政府南": "Xinbei District Government South",
+    "新城南都": "Xinchengnandou",
+    "新天地广场": "Xintiandi Square",
+    "新天安城市花园": "Xintiananchengshi Garden",
+    "新平路武南路": "Xinping Rd. / Wunan Rd.",
+    "新盛花苑": "Xinsheng Garden",
+    "新龙大桥": "Xinlong Bridge",
+    "星港花苑": "Xinggang Garden",
+    "星港路玫瑰路": "Xinggang Rd. / Meigui Rd.",
+    "星港路茶花路": "Xinggang Rd. / Chahua Rd.",
+    "星火路永胜路": "Xinghuo Rd. / Yongsheng Rd.",
+    "晋陵路太湖路": "Jinling Rd. / Taihu Rd.",
+    "晋陵路河海路": "Jinling Rd. / Hehai Rd.",
+    "晋陵路龙锦路": "Jinling Rd. / Longjin Rd.",
+    "朝阳新村东": "Zhaoyang New Village East",
+    "朝阳桥": "Zhaoyang Bridge",
+    "机电学院": "CZIMT",
+    "村前首末站": "Cunqian Bus Terminus",
+    "椿庭桥": "Chunting Bridge",
+    "椿桂园": "Chunguiyuan",
+    "武进公交中心站": "Wujin Bus Center",
+    "武进公交中心站东": "Wujin Bus Center East",
+    "武进创新产业园": "Wujin Innovation Industrial Park",
+    "武进区政府北门": "Wujin District Government North Gate",
+    "武进医院": "Wujin Hospital",
+    "武进医院北": "Wujin Hospital North",
+    "武进医院南院公交站": "Wujin Hospital South Campus",
+    "武进汽车客运站": "Wujin Coach Station",
+    "武进高新区管委会": "Wujin High-tech Zone Administration",
+    "永宁花园": "Yongning Garden",
+    "永宁路公交枢纽": "Yongning Rd. Bus Hub",
+    "永宁路关河路": "Yongning Rd. / Guanhe Rd.",
+    "永宁路飞龙路": "Yongning Rd. / Feilong Rd.",
+    "永宁路龙城大道": "Yongning Rd. / Longcheng Ave.",
+    "永宁路龙锦路": "Yongning Rd. / Longjin Rd.",
+    "永宁雅苑": "Yongningyayuan",
+    "汉江路华山路": "Hanjiang Rd. / Huashan Rd.",
+    "汉江路建东路": "Hanjiang Rd. / Jiandong Rd.",
+    "汉江路晋陵路": "Hanjiang Rd. / Jinling Rd.",
+    "汉江路泰山路": "Hanjiang Rd. / Taishan Rd.",
+    "汉江路衡山路": "Hanjiang Rd. / Hengshan Rd.",
+    "汉江路通江路": "Hanjiang Rd. / Tongjiang Rd.",
+    "汉江路长江路": "Hanjiang Rd. / Changjiang Rd.",
+    "江南商场公交站": "Jiangnan Shopping Center Bus Stop",
+    "江苏银行": "Bank of Jiangsu",
+    "沿江高铁武进站": "Wujin Rwy. Sta.",
+    "泰和之春北": "Taihezhichun North",
+    "洛阳阳湖村": "Luoyang Yanghu Village",
+    "浦南南村": "Punan South Village",
+    "海湖路凤栖路": "Haihu Rd. / Fengqi Rd.",
+    "海湖路凤翔路": "Haihu Rd. / Fengxiang Rd.",
+    "淹城公交枢纽": "Yancheng Bus Hub",
+    "清潭六村": "Qingtanliu Village",
+    "清潭西站": "Qingtanxizhan",
+    "湖塘乐购": "Hutang Tesco",
+    "湖塘桥实验小学": "Hutangqiao Experimental Primary School",
+    "湖塘湾里小区": "Hutangwanli Community",
+    "湖塘科技产业园首末站": "Hutang Science and Technology Park Bus Terminus",
+    "湖塘镇便民服务中心": "Hutang Public Services Center",
+    "湖滨花苑北": "Hubin Garden North",
+    "湖滨路武进大道": "Hubin Rd. / Wujin Ave.",
+    "溪湖小镇": "Xihuxiaozhen",
+    "滆湖路花园街": "Gehu Rd. / Huayuan St.",
+    "火车站": "Changzhou Railway Station",
+    "火车站东公交枢纽": "Changzhou Railway Station East Bus Hub",
+    "火车站公交中心站": "Railway Station Bus Center",
+    "烈士陵园": "Martyrs' Cemetery",
+    "玉塘路人民路": "Yutang Rd. / Renmin Rd.",
+    "玉塘路定安路": "Yutang Rd. / Dingan Rd.",
+    "玉塘路社桥路": "Yutang Rd. / Sheqiao Rd.",
+    "环湖路丰泽路": "Huanhu Rd. / Fengze Rd.",
+    "环湖路云杉路": "Huanhu Rd. / Yunshan Rd.",
+    "珠江花园": "Zhujiang Garden",
+    "珠江路科四路": "Zhujiang Rd. / Kesi Rd.",
+    "珠江路衡山路": "Zhujiang Rd. / Hengshan Rd.",
+    "白荡河公交中心站": "Baidanghe Bus Center",
+    "盘龙苑": "Panlongyuan",
+    "省武高": "Jiangsu Wujin Senior High School",
+    "省武高西": "Jiangsu Wujin Senior High School West",
+    "瞿秋白纪念馆": "Qu Qiubai Memorial Hall",
+    "礼嘉首末站": "Lijia Bus Terminus",
+    "科教城南": "Science and Technology City South",
+    "稻香路祥云路": "Daoxiang Rd. / Xiangyun Rd.",
+    "稻香路腾龙路": "Daoxiang Rd. / Tenglong Rd.",
+    "稻香路西太湖大道": "Daoxiang Rd. / Xitaihu Ave.",
+    "竹林路庙湾路": "Zhulin Rd. / Miaowan Rd.",
+    "竹林路虹景路": "Zhulin Rd. / Hongjing Rd.",
+    "竹林路青洋路": "Zhulin Rd. / Qingyang Rd.",
+    "竹林路飞龙路": "Zhulin Rd. / Feilong Rd.",
+    "竹林路龙城大道": "Zhulin Rd. / Longcheng Ave.",
+    "竹林路龙锦路": "Zhulin Rd. / Longjin Rd.",
+    "第一医院": "Changzhou No. 1 Hospital",
+    "第三医院": "Changzhou No. 3 Hospital",
+    "紫荆公园": "Zijing Park",
+    "红梅东村": "Hongmeidong Village",
+    "红梅公交中心站": "Hongmei Bus Center",
+    "红梅公园": "Hongmei Park",
+    "红梅文化": "Hongmeiwenhua",
+    "红梅文化站": "Hongmeiwenhuazhan",
+    "红梅新村": "Hongmei New Village",
+    "红梅街道": "Hongmeijiedao",
+    "纺织学院": "Changzhou Vocational Institute of Textile and Garment",
+    "绿杨路延政大道": "Lvyang Rd. / Yanzheng Ave.",
+    "绿杨路稻香路": "Lvyang Rd. / Daoxiang Rd.",
+    "绿洲家园": "Lvzhoujiayuan",
+    "翠竹新村": "Cuizhu New Village",
+    "翠竹西站": "Cuizhuxizhan",
+    "聚湖家园南": "Juhujiayuan South",
+    "聚湖家园西": "Juhujiayuan West",
+    "聚湖路兰陵路": "Juhu Rd. / Lanling Rd.",
+    "芦墅广景园": "Lushuguangjingyuan",
+    "花博园北": "Huaboyuan North",
+    "花博园西": "Huaboyuan West",
+    "花园新村": "Huayuan New Village",
+    "花园汽车站": "Huayuan Coach Station",
+    "花园街大通路": "Huayuan St. / Datong Rd.",
+    "花园街广电路": "Huayuan St. / Guangdian Rd.",
+    "花园街府东路": "Huayuan St. / Fudong Rd.",
+    "花园街延政大道": "Huayuan St. / Yanzheng Ave.",
+    "花园街永胜路": "Huayuan St. / Yongsheng Rd.",
+    "花园街滆湖路": "Huayuan St. / Gehu Rd.",
+    "花园街聚湖路": "Huayuan St. / Juhu Rd.",
+    "花园西郡": "Huayuanxijun",
+    "范家桥东": "Fanjia Bridge East",
+    "茶花路星港路": "Chahua Rd. / Xinggang Rd.",
+    "荡南": "Dangnan",
+    "莱茵花苑": "Laiyin Garden",
+    "菱溪名居北": "Lingximingju North",
+    "蒋家塘": "Jiangjiatang",
+    "虹景路翠虹路": "Hongjing Rd. / Cuihong Rd.",
+    "虹景金桂园": "Hongjing Jinguiyuan",
+    "行政中心北门": "Administrative Center North Gate",
+    "行政中心西门": "Administrative Center West Gate",
+    "衡山路科二路": "Hengshan Rd. / Keer Rd.",
+    "西太湖医院": "Xitaihu Hospital",
+    "西新桥": "Xixinqiao",
+    "西林公园公交枢纽": "Xilin Park Bus Hub",
+    "西横街健身路": "Xiheng St. / Jianshen Rd.",
+    "西湖路凤翔路": "Xihu Rd. / Fengxiang Rd.",
+    "西湖路和平路": "Xihu Rd. / Heping Rd.",
+    "谐禾齿科医院": "Xiehechike Hospital",
+    "谭墅": "Tanshu",
+    "赵家塘": "Zhaojiatang",
+    "路劲•又一城": "Lujin - Youyicheng",
+    "辽河路华山路": "Liaohe Rd. / Huashan Rd.",
+    "辽河路常澄路": "Liaohe Rd. / Changcheng Rd.",
+    "辽河路衡山路": "Liaohe Rd. / Hengshan Rd.",
+    "辽河路通江路": "Liaohe Rd. / Tongjiang Rd.",
+    "辽河路长江路": "Liaohe Rd. / Changjiang Rd.",
+    "通江路太湖路": "Tongjiang Rd. / Taihu Rd.",
+    "通江路汉江路": "Tongjiang Rd. / Hanjiang Rd.",
+    "通江路河海路": "Tongjiang Rd. / Hehai Rd.",
+    "通江路黄河路": "Tongjiang Rd. / Huanghe Rd.",
+    "通江路龙城大道": "Tongjiang Rd. / Longcheng Ave.",
+    "金百国际": "Jinbaiguoji",
+    "金鸡路长江路": "Jinji Rd. / Changjiang Rd.",
+    "钟楼公交中心站": "Zhonglou Bus Center",
+    "钟楼区政府": "Zhonglou District Government",
+    "银河湾第一城": "Yinhewandiyicheng",
+    "锦海星城": "Jinhaixingcheng",
+    "长江路中吴大道": "Changjiang Rd. / Zhongwu Ave.",
+    "长江路云河路": "Changjiang Rd. / Yunhe Rd.",
+    "长江路勤业路": "Changjiang Rd. / Qinye Rd.",
+    "长江路嫩江路": "Changjiang Rd. / Nenjiang Rd.",
+    "长江路怀德路": "Changjiang Rd. / Huaide Rd.",
+    "长江路新桥大街": "Changjiang Rd. / Xinqiaoda St.",
+    "长江路星园路": "Changjiang Rd. / Xingyuan Rd.",
+    "长江路科勒路": "Changjiang Rd. / Kelei Rd.",
+    "长江路紫荆路": "Changjiang Rd. / Zijing Rd.",
+    "长江路红河路": "Changjiang Rd. / Honghe Rd.",
+    "长江路荆川东路": "Changjiang Rd. / Jingchuandong Rd.",
+    "长江路金沙江路": "Changjiang Rd. / Jinshajiang Rd.",
+    "长江路飞龙路": "Changjiang Rd. / Feilong Rd.",
+    "长江路龙须路": "Changjiang Rd. / Longxu Rd.",
+    "长沟路大通路": "Zhanggou Rd. / Datong Rd.",
+    "长沟路聚湖路": "Zhanggou Rd. / Juhu Rd.",
+    "长虹路花园街": "Changhong Rd. / Huayuan St.",
+    "阳湖广场": "Yanghu Square",
+    "雪堰公交站": "Xueyan Bus Stop",
+    "青山桥": "Qingshan Bridge",
+    "青枫公馆": "Qingfenggongguan",
+    "青洋路竹林路": "Qingyang Rd. / Zhulin Rd.",
+    "青龙苑": "Qinglongyuan",
+    "青龙路虹景路": "Qinglong Rd. / Hongjing Rd.",
+    "飞龙路竹林路": "Feilong Rd. / Zhulin Rd.",
+    "香树湾": "Xiangshuwan",
+    "马公桥": "Magong Bridge",
+    "魏村德胜": "Weicun Desheng",
+    "魏村首末站": "Weicun Bus Terminus",
+    "鹤园路局前街": "Heyuan Rd. / Juqian St.",
+    "黄河路华山路": "Huanghe Rd. / Huashan Rd.",
+    "黄河路泰山路": "Huanghe Rd. / Taishan Rd.",
+    "鼎武医院": "Dingwu Hospital",
+    "龙城大道新堂路": "Longcheng Ave. / Xintang Rd.",
+    "龙城大道永宁路": "Longcheng Ave. / Yongning Rd.",
+    "龙城大道竹林路": "Longcheng Ave. / Zhulin Rd.",
+    "龙洲伊都": "Longzhouyidou",
+    "龙虎塘公交枢纽": "Longhutang Bus Hub",
+    "龙锦路北塘河路": "Longjin Rd. / Beitanghe Rd.",
+    "龙锦路天目山路": "Longjin Rd. / Tianmushan Rd.",
+    "龙锦路晋陵路": "Longjin Rd. / Jinling Rd.",
+    "龙锦路永宁路": "Longjin Rd. / Yongning Rd.",
+    "龙锦路税务大楼": "Longjin Rd. Tax Service Building"
+  },
+  "serviceHours": {
+    "cz-dir-320400010581": {
+      "first": "06:35",
+      "last": "21:05"
+    },
+    "cz-dir-320400010621": {
+      "first": "05:00",
+      "last": "21:30"
+    },
+    "cz-dir-320400010622": {
+      "first": "05:00",
+      "last": "22:25"
+    },
+    "cz-dir-320400010625": {
+      "first": "05:00",
+      "last": "21:00"
+    },
+    "cz-dir-320400010626": {
+      "first": "05:52",
+      "last": "21:52"
+    },
+    "cz-dir-320400010681": {
+      "first": "06:05",
+      "last": "22:35"
+    },
+    "cz-dir-320400010682": {
+      "first": "06:25",
+      "last": "19:25"
+    },
+    "cz-dir-320400010683": {
+      "first": "06:00",
+      "last": "20:00"
+    },
+    "cz-dir-320400010684": {
+      "first": "05:30",
+      "last": "22:00"
+    },
+    "cz-dir-320400010755": {
+      "first": "05:45",
+      "last": "21:40"
+    },
+    "cz-dir-320400010757": {
+      "first": "05:20",
+      "last": "21:00"
+    },
+    "cz-dir-320400010758": {
+      "first": "05:45",
+      "last": "22:25"
+    },
+    "cz-dir-320400010760": {
+      "first": "04:50",
+      "last": "21:30"
+    },
+    "cz-dir-320400010809": {
+      "first": "05:30",
+      "last": "19:00"
+    },
+    "cz-dir-320400010839": {
+      "first": "06:00",
+      "last": "18:40"
+    },
+    "cz-dir-320400010840": {
+      "first": "06:00",
+      "last": "18:05"
+    },
+    "cz-dir-320400010848": {
+      "first": "05:38",
+      "last": "19:18"
+    },
+    "cz-dir-320400010852": {
+      "first": "05:45",
+      "last": "19:10"
+    },
+    "cz-dir-320400010866": {
+      "first": "05:20",
+      "last": "18:20"
+    },
+    "cz-dir-320400010867": {
+      "first": "05:50",
+      "last": "18:30"
+    },
+    "cz-dir-320400010882": {
+      "first": "05:51",
+      "last": "19:51"
+    },
+    "cz-dir-320400010883": {
+      "first": "05:00",
+      "last": "19:00"
+    },
+    "cz-dir-320400010885": {
+      "first": "05:10",
+      "last": "18:15"
+    },
+    "cz-dir-320400010887": {
+      "first": "05:00",
+      "last": "18:00"
+    },
+    "cz-dir-320400010888": {
+      "first": "05:40",
+      "last": "18:30"
+    },
+    "cz-dir-320400010890": {
+      "first": "05:45",
+      "last": "19:25"
+    },
+    "cz-dir-320400010896": {
+      "first": "06:00",
+      "last": "18:30"
+    },
+    "cz-dir-320400010907": {
+      "first": "05:45",
+      "last": "20:30"
+    },
+    "cz-dir-320400010908": {
+      "first": "05:30",
+      "last": "19:30"
+    },
+    "cz-dir-320400010923": {
+      "first": "05:58",
+      "last": "19:08"
+    },
+    "cz-dir-320400010924": {
+      "first": "05:20",
+      "last": "18:30"
+    },
+    "cz-dir-320400010935": {
+      "first": "05:00",
+      "last": "20:30"
+    },
+    "cz-dir-320400010936": {
+      "first": "05:40",
+      "last": "21:30"
+    },
+    "cz-dir-320400010941": {
+      "first": "05:40",
+      "last": "23:15"
+    },
+    "cz-dir-320400010942": {
+      "first": "04:55",
+      "last": "22:30"
+    },
+    "cz-dir-320400010950": {
+      "first": "05:00",
+      "last": "22:00"
+    },
+    "cz-dir-320400010951": {
+      "first": "05:45",
+      "last": "23:00"
+    },
+    "cz-dir-320400010972": {
+      "first": "05:00",
+      "last": "18:30"
+    },
+    "cz-dir-320400011002": {
+      "first": "06:42",
+      "last": "18:47"
+    },
+    "cz-dir-320400011003": {
+      "first": "05:15",
+      "last": "19:00"
+    },
+    "cz-dir-320400011006": {
+      "first": "06:00",
+      "last": "19:45"
+    },
+    "cz-dir-320400011009": {
+      "first": "05:55",
+      "last": "18:00"
+    },
+    "cz-dir-320400011018": {
+      "first": "06:22",
+      "last": "22:22"
+    },
+    "cz-dir-320400011019": {
+      "first": "05:30",
+      "last": "21:30"
+    },
+    "cz-dir-320400011028": {
+      "first": "05:55",
+      "last": "18:25"
+    },
+    "cz-dir-320400011057": {
+      "first": "05:10",
+      "last": "17:40"
+    },
+    "cz-dir-320400011062": {
+      "first": "05:15",
+      "last": "19:00"
+    },
+    "cz-dir-320400011079": {
+      "first": "05:30",
+      "last": "21:15"
+    },
+    "cz-dir-320400011084": {
+      "first": "05:30",
+      "last": "21:15"
+    },
+    "cz-dir-320400011632": {
+      "first": "05:40",
+      "last": "20:30"
+    },
+    "cz-dir-320400011633": {
+      "first": "06:36",
+      "last": "21:26"
+    },
+    "cz-dir-320400011635": {
+      "first": "06:00",
+      "last": "19:00"
+    },
+    "cz-dir-900000024914": {
+      "first": "05:54",
+      "last": "21:34"
+    },
+    "cz-dir-900000024915": {
+      "first": "05:20",
+      "last": "21:05"
+    },
+    "cz-dir-900000024936": {
+      "first": "06:00",
+      "last": "20:50"
+    },
+    "cz-dir-900000024937": {
+      "first": "06:00",
+      "last": "20:20"
+    },
+    "cz-dir-900000074134": {
+      "first": "06:00",
+      "last": "18:00"
+    },
+    "cz-dir-900000074135": {
+      "first": "06:30",
+      "last": "18:35"
+    },
+    "cz-dir-900000085147": {
+      "first": "06:30",
+      "last": "21:30"
+    },
+    "cz-dir-900000206233": {
+      "first": "06:00",
+      "last": "21:00"
+    },
+    "cz-dir-900000206234": {
+      "first": "06:00",
+      "last": "21:00"
+    }
+  }
+}

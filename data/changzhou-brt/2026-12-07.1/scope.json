@@ -1,0 +1,4740 @@
+{
+  "version": "2026-12-07.1",
+  "checkedAt": "2026-12-07",
+  "routes": [
+    {
+      "routeId": "cz-bus-b1",
+      "label": "B1路",
+      "category": "system",
+      "directionIds": [
+        "cz-dir-320400010764",
+        "cz-dir-320400010763"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-fbdd0b5ea938d9"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-3822d31219f6a9"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-3c92f4439b02cf"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-ee11443547ffcc"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-a67785ee630667"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-797c2052ffa239"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-e1205af4f4005e"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-0e4500577ea935"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-352052e5b6cc52"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-b96ec668822ea2"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-a517f48b62f337"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-473b1dba9d0572"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-e7cbddfd69fc89"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-f02e0bee5412c0"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-e22b514d80e2fd"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-9aa43e7685e92d"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-656021c6046b33"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-28e5d713066503"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-caa955e95707bf"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-30fb6f376df525"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-2967a24596240f"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-2a618c70adacc2"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-cd6934cc13e969"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-8c1d8f6b0ad56d"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-c84092dac1a640"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-df15a4d001f5d0"
+        },
+        {
+          "directionId": "cz-dir-320400010764",
+          "platformId": "cz-p-6969b88205c97f"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-5897bb3618303e"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-983f09fbbe1f76"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-e1b57809cd13b2"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-a980d02133481f"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-99c3b658665407"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-d42258aa0abd72"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-d477118dfcbc96"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-6d3d9cd61e221d"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-85403a477f2ef9"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-d30b3b7cca8763"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-4aa5b23a72dcdb"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-ffe048e84f54c8"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-84beca9387b9cd"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-19ad51c266867b"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-bc84339ac7e756"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-1ffa41e4eda274"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-3d42486d13fbdb"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-9f7f5e9bef50d2"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-8a21d55fe419d9"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-47bc12de72e1c1"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-c63cef85c862eb"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-a76874d1e42cef"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-a142c7540580ac"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-3364cde4e16dfe"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-9c2b2e2f0199dd"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-7cff90b2827b30"
+        },
+        {
+          "directionId": "cz-dir-320400010763",
+          "platformId": "cz-p-566b32acaedaf1"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_3f9e2a45",
+        "amap-js",
+        "czgj-1085894",
+        "czgj-1081824"
+      ],
+      "directoryUpdated": "2026-05-20"
+    },
+    {
+      "routeId": "cz-bus-b2",
+      "label": "B2路",
+      "category": "system",
+      "directionIds": [
+        "cz-dir-320400010935",
+        "cz-dir-320400010936"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010935",
+          "platformId": "cz-p-e5b9b6139e65ce"
+        },
+        {
+          "directionId": "cz-dir-320400010935",
+          "platformId": "cz-p-b80a5ee3473a53"
+        },
+        {
+          "directionId": "cz-dir-320400010935",
+          "platformId": "cz-p-6a2c91692c5b83"
+        },
+        {
+          "directionId": "cz-dir-320400010936",
+          "platformId": "cz-p-115d929f4d6b77"
+        },
+        {
+          "directionId": "cz-dir-320400010936",
+          "platformId": "cz-p-493aa3a8803e23"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_3ef02dd0",
+        "amap-js",
+        "czgj-1084346",
+        "czgj-1081824",
+        "b2-arrival",
+        "b2-departure"
+      ],
+      "directoryUpdated": "2025-12-17"
+    },
+    {
+      "routeId": "cz-bus-h1",
+      "label": "H1路",
+      "category": "system",
+      "directionIds": [
+        "cz-dir-320400011079"
+      ],
+      "qualifyingCalls": [],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_683aebf8",
+        "amap-js",
+        "ring"
+      ],
+      "directoryUpdated": "2026-05-21",
+      "note": "快速公交配套环线，单向环行。"
+    },
+    {
+      "routeId": "cz-bus-h2",
+      "label": "H2路",
+      "category": "system",
+      "directionIds": [
+        "cz-dir-320400011084"
+      ],
+      "qualifyingCalls": [],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_26940254",
+        "amap-js",
+        "ring"
+      ],
+      "directoryUpdated": "2026-05-21",
+      "note": "快速公交配套环线，单向环行。"
+    },
+    {
+      "routeId": "cz-bus-b10",
+      "label": "B10路",
+      "category": "system",
+      "directionIds": [
+        "cz-dir-900000024937",
+        "cz-dir-900000024936"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-900000024937",
+          "platformId": "cz-p-d30b3b7cca8763"
+        },
+        {
+          "directionId": "cz-dir-900000024937",
+          "platformId": "cz-p-4aa5b23a72dcdb"
+        },
+        {
+          "directionId": "cz-dir-900000024936",
+          "platformId": "cz-p-28e5d713066503"
+        },
+        {
+          "directionId": "cz-dir-900000024936",
+          "platformId": "cz-p-caa955e95707bf"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_d1dd93eb",
+        "amap-js"
+      ],
+      "directoryUpdated": "2025-08-06"
+    },
+    {
+      "routeId": "cz-bus-b11",
+      "label": "B11路",
+      "category": "system",
+      "directionIds": [
+        "cz-dir-320400010757",
+        "cz-dir-320400010755"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010757",
+          "platformId": "cz-p-3822d31219f6a9"
+        },
+        {
+          "directionId": "cz-dir-320400010757",
+          "platformId": "cz-p-b96ec668822ea2"
+        },
+        {
+          "directionId": "cz-dir-320400010757",
+          "platformId": "cz-p-473b1dba9d0572"
+        },
+        {
+          "directionId": "cz-dir-320400010757",
+          "platformId": "cz-p-e7cbddfd69fc89"
+        },
+        {
+          "directionId": "cz-dir-320400010755",
+          "platformId": "cz-p-bc84339ac7e756"
+        },
+        {
+          "directionId": "cz-dir-320400010755",
+          "platformId": "cz-p-1ffa41e4eda274"
+        },
+        {
+          "directionId": "cz-dir-320400010755",
+          "platformId": "cz-p-3d42486d13fbdb"
+        },
+        {
+          "directionId": "cz-dir-320400010755",
+          "platformId": "cz-p-8a21d55fe419d9"
+        },
+        {
+          "directionId": "cz-dir-320400010755",
+          "platformId": "cz-p-566b32acaedaf1"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_c3005ecd",
+        "amap-js",
+        "czgj-1085894"
+      ],
+      "directoryUpdated": "2026-09-30"
+    },
+    {
+      "routeId": "cz-bus-b12",
+      "label": "B12路",
+      "category": "system",
+      "directionIds": [
+        "cz-dir-320400010760",
+        "cz-dir-320400010758"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010760",
+          "platformId": "cz-p-84beca9387b9cd"
+        },
+        {
+          "directionId": "cz-dir-320400010760",
+          "platformId": "cz-p-19ad51c266867b"
+        },
+        {
+          "directionId": "cz-dir-320400010758",
+          "platformId": "cz-p-e22b514d80e2fd"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_d4f1cbfa",
+        "amap-js",
+        "czgj-1081824"
+      ],
+      "directoryUpdated": "2026-09-14"
+    },
+    {
+      "routeId": "cz-bus-b13",
+      "label": "B13路",
+      "category": "system",
+      "directionIds": [
+        "cz-dir-320400010762",
+        "cz-dir-320400010761"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010762",
+          "platformId": "cz-p-d30b3b7cca8763"
+        },
+        {
+          "directionId": "cz-dir-320400010762",
+          "platformId": "cz-p-4aa5b23a72dcdb"
+        },
+        {
+          "directionId": "cz-dir-320400010762",
+          "platformId": "cz-p-ffe048e84f54c8"
+        },
+        {
+          "directionId": "cz-dir-320400010762",
+          "platformId": "cz-p-84beca9387b9cd"
+        },
+        {
+          "directionId": "cz-dir-320400010761",
+          "platformId": "cz-p-e22b514d80e2fd"
+        },
+        {
+          "directionId": "cz-dir-320400010761",
+          "platformId": "cz-p-9aa43e7685e92d"
+        },
+        {
+          "directionId": "cz-dir-320400010761",
+          "platformId": "cz-p-656021c6046b33"
+        },
+        {
+          "directionId": "cz-dir-320400010761",
+          "platformId": "cz-p-28e5d713066503"
+        },
+        {
+          "directionId": "cz-dir-320400010761",
+          "platformId": "cz-p-caa955e95707bf"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_eb55f4fa",
+        "amap-js",
+        "czgj-1081824"
+      ],
+      "directoryUpdated": "2025-07-15"
+    },
+    {
+      "routeId": "cz-bus-b15",
+      "label": "B15路",
+      "category": "system",
+      "directionIds": [
+        "cz-dir-320400011632",
+        "cz-dir-320400011633"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400011632",
+          "platformId": "cz-p-e1205af4f4005e"
+        },
+        {
+          "directionId": "cz-dir-320400011632",
+          "platformId": "cz-p-0e4500577ea935"
+        },
+        {
+          "directionId": "cz-dir-320400011632",
+          "platformId": "cz-p-352052e5b6cc52"
+        },
+        {
+          "directionId": "cz-dir-320400011633",
+          "platformId": "cz-p-47bc12de72e1c1"
+        },
+        {
+          "directionId": "cz-dir-320400011633",
+          "platformId": "cz-p-c63cef85c862eb"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_322f8854",
+        "amap-js",
+        "czgj-1085894"
+      ],
+      "directoryUpdated": "2026-09-30"
+    },
+    {
+      "routeId": "cz-bus-b18",
+      "label": "B18路",
+      "category": "system",
+      "directionIds": [
+        "cz-dir-900000206233",
+        "cz-dir-900000206234"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-900000206233",
+          "platformId": "cz-p-ee11443547ffcc"
+        },
+        {
+          "directionId": "cz-dir-900000206233",
+          "platformId": "cz-p-a67785ee630667"
+        },
+        {
+          "directionId": "cz-dir-900000206234",
+          "platformId": "cz-p-a142c7540580ac"
+        },
+        {
+          "directionId": "cz-dir-900000206234",
+          "platformId": "cz-p-3364cde4e16dfe"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_692ebb95",
+        "amap-js"
+      ],
+      "directoryUpdated": "2026-05-20"
+    },
+    {
+      "routeId": "cz-bus-b22",
+      "label": "B22路",
+      "category": "system",
+      "directionIds": [
+        "cz-dir-900000024915",
+        "cz-dir-900000024914"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-900000024915",
+          "platformId": "cz-p-e5b9b6139e65ce"
+        },
+        {
+          "directionId": "cz-dir-900000024915",
+          "platformId": "cz-p-b80a5ee3473a53"
+        },
+        {
+          "directionId": "cz-dir-900000024915",
+          "platformId": "cz-p-6a2c91692c5b83"
+        },
+        {
+          "directionId": "cz-dir-900000024914",
+          "platformId": "cz-p-115d929f4d6b77"
+        },
+        {
+          "directionId": "cz-dir-900000024914",
+          "platformId": "cz-p-493aa3a8803e23"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_1dc114c2",
+        "amap-js",
+        "czgj-1081824"
+      ],
+      "directoryUpdated": "2026-09-14"
+    },
+    {
+      "routeId": "cz-bus-b23",
+      "label": "B23路",
+      "category": "system",
+      "directionIds": [
+        "cz-dir-320400010942",
+        "cz-dir-320400010941"
+      ],
+      "qualifyingCalls": [],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_c7098374",
+        "amap-js",
+        "czgj-1081824"
+      ],
+      "directoryUpdated": "2025-07-15",
+      "note": "系统支线，施工后现行站序无专用站台。"
+    },
+    {
+      "routeId": "cz-bus-1",
+      "label": "1路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010685",
+        "cz-dir-320400010686"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010685",
+          "platformId": "cz-p-bc84339ac7e756"
+        },
+        {
+          "directionId": "cz-dir-320400010685",
+          "platformId": "cz-p-1ffa41e4eda274"
+        },
+        {
+          "directionId": "cz-dir-320400010686",
+          "platformId": "cz-p-e7cbddfd69fc89"
+        },
+        {
+          "directionId": "cz-dir-320400010686",
+          "platformId": "cz-p-f02e0bee5412c0"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_24f5dad9",
+        "amap-js",
+        "czgj-1081824"
+      ],
+      "directoryUpdated": "2026-09-14",
+      "note": "五号线施工期间新增劳动路广化街专用站。"
+    },
+    {
+      "routeId": "cz-bus-2",
+      "label": "2路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010951",
+        "cz-dir-320400010950"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010951",
+          "platformId": "cz-p-9c2b2e2f0199dd"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_5cbfef9e",
+        "amap-js",
+        "czgj-1084693",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-05-22",
+      "marchAdmissions": [
+        {
+          "name": "机电学院",
+          "bearing": "东行"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-11",
+      "label": "11路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400011019",
+        "cz-dir-320400011018"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400011019",
+          "platformId": "cz-p-6d3d9cd61e221d"
+        },
+        {
+          "directionId": "cz-dir-320400011018",
+          "platformId": "cz-p-2967a24596240f"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_94d65922",
+        "amap-js",
+        "czgj-1083183"
+      ],
+      "directoryUpdated": "2025-07-15"
+    },
+    {
+      "routeId": "cz-bus-12",
+      "label": "12路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010684",
+        "cz-dir-320400010681"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010684",
+          "platformId": "cz-p-f02e0bee5412c0"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_27905c0e",
+        "amap-js",
+        "czgj-1084694",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-03-23",
+      "marchAdmissions": [
+        {
+          "name": "劳动路广化街",
+          "bearing": "北行"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-14",
+      "label": "14路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010690",
+        "cz-dir-320400010687"
+      ],
+      "qualifyingCalls": [],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_be53b447",
+        "amap-js",
+        "czgj-1085894",
+        "czgj-1084695",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-10-26",
+      "marchAdmissions": [
+        {
+          "name": "兰陵路人民路",
+          "bearing": "双向"
+        }
+      ],
+      "note": "平时双向停靠兰陵路人民路专用站，施工期间两向改停同名常规站。"
+    },
+    {
+      "routeId": "cz-bus-19",
+      "label": "19路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010696",
+        "cz-dir-320400010695"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010695",
+          "platformId": "cz-p-c84092dac1a640"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_74a4f39a",
+        "amap-js",
+        "czgj-1084695",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-10-08",
+      "marchAdmissions": [
+        {
+          "name": "辽河路衡山路",
+          "bearing": "西行"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-20",
+      "label": "20路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010822",
+        "cz-dir-320400010823"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010822",
+          "platformId": "cz-p-8a21d55fe419d9"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_5085a6b6",
+        "amap-js",
+        "czgj-1085894",
+        "czgj-1084695",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-03-19",
+      "marchAdmissions": [
+        {
+          "name": "兰陵路人民路",
+          "bearing": "北行"
+        },
+        {
+          "name": "兰陵路聚湖路",
+          "bearing": "南行"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-31",
+      "label": "31路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010625",
+        "cz-dir-320400010626"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010625",
+          "platformId": "cz-p-19ad51c266867b"
+        },
+        {
+          "directionId": "cz-dir-320400010625",
+          "platformId": "cz-p-bc84339ac7e756"
+        },
+        {
+          "directionId": "cz-dir-320400010626",
+          "platformId": "cz-p-f02e0bee5412c0"
+        },
+        {
+          "directionId": "cz-dir-320400010626",
+          "platformId": "cz-p-e22b514d80e2fd"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_7b96b565",
+        "amap-js",
+        "czgj-1081824"
+      ],
+      "directoryUpdated": "2026-09-14",
+      "note": "五号线施工期间临时加入劳动路广化街、西新桥专用站。"
+    },
+    {
+      "routeId": "cz-bus-46",
+      "label": "46路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010642",
+        "cz-dir-320400010641"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010642",
+          "platformId": "cz-p-a980d02133481f"
+        },
+        {
+          "directionId": "cz-dir-320400010641",
+          "platformId": "cz-p-c84092dac1a640"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_bf833861",
+        "amap-js",
+        "czgj-1084695",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-05-20",
+      "marchAdmissions": [
+        {
+          "name": "辽河路衡山路",
+          "bearing": "双向"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-53",
+      "label": "53路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-900000024925",
+        "cz-dir-900000024953"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-900000024925",
+          "platformId": "cz-p-e22b514d80e2fd"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_11c3473f",
+        "amap-js",
+        "czgj-1084694",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-09-16",
+      "marchAdmissions": [
+        {
+          "name": "西新桥",
+          "bearing": "北行"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-74",
+      "label": "74路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010923",
+        "cz-dir-320400010924"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010924",
+          "platformId": "cz-p-a67785ee630667"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_708872c4",
+        "amap-js",
+        "czgj-1084693",
+        "czgj-1083266",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-05-21",
+      "marchAdmissions": [
+        {
+          "name": "工业学院",
+          "bearing": "北行"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-94",
+      "label": "94路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400011003",
+        "cz-dir-320400011006"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400011003",
+          "platformId": "cz-p-b80a5ee3473a53"
+        },
+        {
+          "directionId": "cz-dir-320400011003",
+          "platformId": "cz-p-6a2c91692c5b83"
+        },
+        {
+          "directionId": "cz-dir-320400011006",
+          "platformId": "cz-p-115d929f4d6b77"
+        },
+        {
+          "directionId": "cz-dir-320400011006",
+          "platformId": "cz-p-493aa3a8803e23"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_533b2f4e",
+        "amap-js",
+        "czgj-1082966"
+      ],
+      "directoryUpdated": "2025-09-01"
+    },
+    {
+      "routeId": "cz-bus-98",
+      "label": "98路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010907",
+        "cz-dir-320400010908"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010907",
+          "platformId": "cz-p-e22b514d80e2fd"
+        },
+        {
+          "directionId": "cz-dir-320400010908",
+          "platformId": "cz-p-19ad51c266867b"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_2cdd3e3b",
+        "amap-js",
+        "czgj-1084694",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-05-20",
+      "marchAdmissions": [
+        {
+          "name": "西新桥",
+          "bearing": "双向"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-18",
+      "label": "18路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400011062",
+        "cz-dir-320400010809"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400011062",
+          "platformId": "cz-p-6d3d9cd61e221d"
+        },
+        {
+          "directionId": "cz-dir-320400010809",
+          "platformId": "cz-p-2967a24596240f"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_bfe4a3eb",
+        "amap-js",
+        "czgj-1085561",
+        "czgj-1085087",
+        "czgj-1083183"
+      ],
+      "directoryUpdated": "2025-09-30"
+    },
+    {
+      "routeId": "cz-bus-36",
+      "label": "36路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010848",
+        "cz-dir-320400010852"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010848",
+          "platformId": "cz-p-6d3d9cd61e221d"
+        },
+        {
+          "directionId": "cz-dir-320400010852",
+          "platformId": "cz-p-2967a24596240f"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_a21de174",
+        "amap-js",
+        "czgj-1083183"
+      ],
+      "directoryUpdated": "2025-12-05"
+    },
+    {
+      "routeId": "cz-bus-40",
+      "label": "40路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010636",
+        "cz-dir-320400010635"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010636",
+          "platformId": "cz-p-e22b514d80e2fd"
+        },
+        {
+          "directionId": "cz-dir-320400010635",
+          "platformId": "cz-p-19ad51c266867b"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_e24a88e0",
+        "amap-js",
+        "czgj-1084694",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-09-14",
+      "marchAdmissions": [
+        {
+          "name": "西新桥",
+          "bearing": "双向"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-48",
+      "label": "48路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010896",
+        "cz-dir-320400010873"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010896",
+          "platformId": "cz-p-2967a24596240f"
+        },
+        {
+          "directionId": "cz-dir-320400010873",
+          "platformId": "cz-p-6d3d9cd61e221d"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_a02dabe5",
+        "amap-js",
+        "czgj-1083183"
+      ],
+      "directoryUpdated": "2026-11-24"
+    },
+    {
+      "routeId": "cz-bus-68",
+      "label": "68路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010971",
+        "cz-dir-320400010972"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010971",
+          "platformId": "cz-p-a142c7540580ac"
+        },
+        {
+          "directionId": "cz-dir-320400010972",
+          "platformId": "cz-p-a67785ee630667"
+        },
+        {
+          "directionId": "cz-dir-320400010972",
+          "platformId": "cz-p-797c2052ffa239"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_f0382ac6",
+        "amap-js",
+        "68-official"
+      ],
+      "directoryUpdated": "2026-09-16"
+    },
+    {
+      "routeId": "cz-bus-72",
+      "label": "72路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010752",
+        "cz-dir-320400010751"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010752",
+          "platformId": "cz-p-3822d31219f6a9"
+        },
+        {
+          "directionId": "cz-dir-320400010751",
+          "platformId": "cz-p-566b32acaedaf1"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_2169a83a",
+        "amap-js",
+        "czgj-1084165"
+      ],
+      "directoryUpdated": "2026-10-26"
+    },
+    {
+      "routeId": "cz-bus-268",
+      "label": "268路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010970",
+        "cz-dir-320400010969"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010970",
+          "platformId": "cz-p-797c2052ffa239"
+        },
+        {
+          "directionId": "cz-dir-320400010969",
+          "platformId": "cz-p-a142c7540580ac"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_63e817da",
+        "amap-js",
+        "czgj-1085640",
+        "czgj-1084693",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-05-21",
+      "marchAdmissions": [
+        {
+          "name": "纺织学院",
+          "bearing": "双向"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-y2",
+      "label": "Y2路(游2)",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400011153",
+        "cz-dir-320400011154"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400011153",
+          "platformId": "cz-p-6d3d9cd61e221d"
+        },
+        {
+          "directionId": "cz-dir-320400011153",
+          "platformId": "cz-p-85403a477f2ef9"
+        },
+        {
+          "directionId": "cz-dir-320400011154",
+          "platformId": "cz-p-30fb6f376df525"
+        },
+        {
+          "directionId": "cz-dir-320400011154",
+          "platformId": "cz-p-2967a24596240f"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_82d63a89",
+        "amap-js"
+      ],
+      "directoryUpdated": "2025-10-31"
+    },
+    {
+      "routeId": "cz-bus-220",
+      "label": "220路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010931",
+        "cz-dir-320400010932"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010931",
+          "platformId": "cz-p-bc84339ac7e756"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_d397d994",
+        "amap-js",
+        "czgj-1084694",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-10-26",
+      "marchAdmissions": [
+        {
+          "name": "劳动路广化街",
+          "bearing": "南行"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-310",
+      "label": "310路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400011057",
+        "cz-dir-320400011028"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400011057",
+          "platformId": "cz-p-b80a5ee3473a53"
+        },
+        {
+          "directionId": "cz-dir-320400011028",
+          "platformId": "cz-p-493aa3a8803e23"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_eaf1f702",
+        "amap-js"
+      ],
+      "directoryUpdated": "2025-07-16"
+    },
+    {
+      "routeId": "cz-bus-320",
+      "label": "320路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010883",
+        "cz-dir-320400010882"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010883",
+          "platformId": "cz-p-3822d31219f6a9"
+        },
+        {
+          "directionId": "cz-dir-320400010882",
+          "platformId": "cz-p-566b32acaedaf1"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_c9d7f5e9",
+        "amap-js",
+        "czgj-1084165"
+      ],
+      "directoryUpdated": "2026-05-21"
+    },
+    {
+      "routeId": "cz-bus-510",
+      "label": "510路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010731",
+        "cz-dir-320400010730"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010731",
+          "platformId": "cz-p-47bc12de72e1c1"
+        },
+        {
+          "directionId": "cz-dir-320400010730",
+          "platformId": "cz-p-0e4500577ea935"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_dfc6baf6",
+        "amap-js",
+        "czgj-1084695",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-05-21",
+      "marchAdmissions": [
+        {
+          "name": "兰陵路长虹路",
+          "bearing": "北行"
+        },
+        {
+          "name": "兰陵路广电路",
+          "bearing": "南行"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-271",
+      "label": "271路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400011021",
+        "cz-dir-320400011023"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400011021",
+          "platformId": "cz-p-3822d31219f6a9"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_81b0dda7",
+        "amap-js",
+        "czgj-1084165",
+        "czgj-1083266"
+      ],
+      "directoryUpdated": "2026-05-21"
+    },
+    {
+      "routeId": "cz-bus-302",
+      "label": "302路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010621",
+        "cz-dir-320400010622"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010621",
+          "platformId": "cz-p-3822d31219f6a9"
+        },
+        {
+          "directionId": "cz-dir-320400010622",
+          "platformId": "cz-p-566b32acaedaf1"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_29b723df",
+        "amap-js",
+        "czgj-1084165"
+      ],
+      "directoryUpdated": "2026-05-20"
+    },
+    {
+      "routeId": "cz-bus-312",
+      "label": "312路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010888",
+        "cz-dir-320400010885"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010885",
+          "platformId": "cz-p-47bc12de72e1c1"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_05db550f",
+        "amap-js",
+        "czgj-1085894",
+        "czgj-1083140",
+        "czgj-1082966"
+      ],
+      "directoryUpdated": "2026-03-19"
+    },
+    {
+      "routeId": "cz-bus-502",
+      "label": "502路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010886",
+        "cz-dir-320400010892"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010886",
+          "platformId": "cz-p-a67785ee630667"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_bf5f1b54",
+        "amap-js",
+        "czgj-1084693",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-05-21",
+      "marchAdmissions": [
+        {
+          "name": "工业学院",
+          "bearing": "北行"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-535",
+      "label": "535路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-900000074134",
+        "cz-dir-900000074135"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-900000074134",
+          "platformId": "cz-p-ee11443547ffcc"
+        },
+        {
+          "directionId": "cz-dir-900000074135",
+          "platformId": "cz-p-9c2b2e2f0199dd"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_22312967",
+        "amap-js",
+        "czgj-1084693",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-09-30",
+      "marchAdmissions": [
+        {
+          "name": "机电学院",
+          "bearing": "双向"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-205",
+      "label": "205路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010683",
+        "cz-dir-320400010682"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010683",
+          "platformId": "cz-p-bc84339ac7e756"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_a27097d9",
+        "amap-js",
+        "czgj-1085855",
+        "czgj-1084694",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-11-02",
+      "marchAdmissions": [
+        {
+          "name": "劳动路广化街",
+          "bearing": "南行"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-517",
+      "label": "517路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010861",
+        "cz-dir-320400010859"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010861",
+          "platformId": "cz-p-493aa3a8803e23"
+        },
+        {
+          "directionId": "cz-dir-320400010859",
+          "platformId": "cz-p-b80a5ee3473a53"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_f6f43ee1",
+        "amap-js",
+        "czgj-1082966"
+      ],
+      "directoryUpdated": "2025-07-16"
+    },
+    {
+      "routeId": "cz-bus-529",
+      "label": "529路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-900000085146",
+        "cz-dir-900000085147"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-900000085146",
+          "platformId": "cz-p-c84092dac1a640"
+        },
+        {
+          "directionId": "cz-dir-900000085147",
+          "platformId": "cz-p-a980d02133481f"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_9e33a42a",
+        "amap-js",
+        "czgj-1084695",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-03-19",
+      "marchAdmissions": [
+        {
+          "name": "辽河路衡山路",
+          "bearing": "双向"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-219",
+      "label": "219路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010582",
+        "cz-dir-320400010581"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010581",
+          "platformId": "cz-p-bc84339ac7e756"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_819fc039",
+        "amap-js",
+        "czgj-1084694",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-03-23",
+      "marchAdmissions": [
+        {
+          "name": "劳动路广化街",
+          "bearing": "南行"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-509",
+      "label": "509路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010840",
+        "cz-dir-320400010839"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010840",
+          "platformId": "cz-p-c63cef85c862eb"
+        },
+        {
+          "directionId": "cz-dir-320400010839",
+          "platformId": "cz-p-0e4500577ea935"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_7b7778b3",
+        "amap-js",
+        "czgj-1084695",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-05-21",
+      "marchAdmissions": [
+        {
+          "name": "兰陵路长虹路",
+          "bearing": "双向"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-72a",
+      "label": "72A路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010999",
+        "cz-dir-320400011000"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010999",
+          "platformId": "cz-p-3822d31219f6a9"
+        },
+        {
+          "directionId": "cz-dir-320400011000",
+          "platformId": "cz-p-566b32acaedaf1"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_7dd6c87e",
+        "amap-js",
+        "czgj-1084165"
+      ],
+      "directoryUpdated": "2026-05-21"
+    },
+    {
+      "routeId": "cz-bus-74a",
+      "label": "74A路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400011002",
+        "cz-dir-320400011009"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400011009",
+          "platformId": "cz-p-a67785ee630667"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_ee90bc4c",
+        "amap-js",
+        "czgj-1084693",
+        "czgj-1083266",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-05-21",
+      "marchAdmissions": [
+        {
+          "name": "工业学院",
+          "bearing": "北行"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-503",
+      "label": "503路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010879",
+        "cz-dir-320400010884"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010879",
+          "platformId": "cz-p-3822d31219f6a9"
+        },
+        {
+          "directionId": "cz-dir-320400010884",
+          "platformId": "cz-p-566b32acaedaf1"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_23ba0c29",
+        "amap-js",
+        "czgj-1085773",
+        "czgj-1084165"
+      ],
+      "directoryUpdated": "2026-10-28"
+    },
+    {
+      "routeId": "cz-bus-308",
+      "label": "308路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010866",
+        "cz-dir-320400010867"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010866",
+          "platformId": "cz-p-797c2052ffa239"
+        },
+        {
+          "directionId": "cz-dir-320400010867",
+          "platformId": "cz-p-a142c7540580ac"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_1fdd5f55",
+        "amap-js",
+        "czgj-1085919",
+        "czgj-1084693",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-11-12",
+      "marchAdmissions": [
+        {
+          "name": "纺织学院",
+          "bearing": "双向"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-3511",
+      "label": "3511路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400011634",
+        "cz-dir-320400011635"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400011634",
+          "platformId": "cz-p-0e4500577ea935"
+        },
+        {
+          "directionId": "cz-dir-320400011635",
+          "platformId": "cz-p-47bc12de72e1c1"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_fc41f291",
+        "amap-js",
+        "czgj-1085436",
+        "czgj-1084695",
+        "march-city"
+      ],
+      "directoryUpdated": "2026-10-28",
+      "marchAdmissions": [
+        {
+          "name": "兰陵路长虹路",
+          "bearing": "北行"
+        },
+        {
+          "name": "兰陵路广电路",
+          "bearing": "南行"
+        }
+      ]
+    },
+    {
+      "routeId": "cz-bus-328",
+      "label": "328路",
+      "category": "regular",
+      "directionIds": [
+        "cz-dir-320400010890",
+        "cz-dir-320400010887"
+      ],
+      "qualifyingCalls": [
+        {
+          "directionId": "cz-dir-320400010890",
+          "platformId": "cz-p-493aa3a8803e23"
+        },
+        {
+          "directionId": "cz-dir-320400010887",
+          "platformId": "cz-p-b80a5ee3473a53"
+        }
+      ],
+      "sourceIds": [
+        "https://changzhou.8684.com.cn/x_35b1e697",
+        "amap-js"
+      ],
+      "directoryUpdated": "2025-07-16"
+    }
+  ],
+  "otherCandidates": [
+    {
+      "label": "38",
+      "decision": "outside",
+      "reason": "用户核实兰陵路光华路双向停靠同名路边普通站；与高德常规站关联及分向站序一致。",
+      "sourceIds": [
+        "operator-review",
+        "amap-js",
+        "historical",
+        "https://changzhou.8684.com.cn/x_9f55d40a"
+      ]
+    },
+    {
+      "label": "551",
+      "decision": "outside",
+      "reason": "用户核实该线使用路边同名常规站。高德的专用站目录混列普通线路。",
+      "sourceIds": [
+        "operator-review",
+        "amap-js",
+        "catalog",
+        "https://changzhou.8684.com.cn/x_bd5688f4"
+      ]
+    },
+    {
+      "label": "B1区间",
+      "decision": "deferred-by-owner",
+      "reason": "本期暂缓整条区间线，包括主交路及进出场交路。",
+      "sourceIds": [
+        "operator-review",
+        "short",
+        "short-official",
+        "https://changzhou.8684.com.cn/x_8b3e9298"
+      ]
+    },
+    {
+      "label": "301",
+      "decision": "outside",
+      "reason": "用户核实301路不进入快速公交站台。",
+      "sourceIds": [
+        "operator-review",
+        "amap-js"
+      ]
+    },
+    {
+      "label": "901",
+      "decision": "outside",
+      "reason": "用户核实三位数9xx夜线不进专用站；两位数94、98按实际进站方向收录。",
+      "sourceIds": [
+        "operator-review",
+        "amap-js",
+        "https://changzhou.8684.com.cn/x_79192953"
+      ]
+    },
+    {
+      "label": "902",
+      "decision": "outside",
+      "reason": "用户核实三位数9xx夜线不进专用站；两位数94、98按实际进站方向收录。",
+      "sourceIds": [
+        "operator-review",
+        "amap-js",
+        "https://changzhou.8684.com.cn/x_f48371dd"
+      ]
+    },
+    {
+      "label": "903",
+      "decision": "outside",
+      "reason": "用户核实三位数9xx夜线不进专用站；两位数94、98按实际进站方向收录。",
+      "sourceIds": [
+        "operator-review",
+        "amap-js",
+        "https://changzhou.8684.com.cn/x_754e0896"
+      ]
+    },
+    {
+      "label": "904",
+      "decision": "outside",
+      "reason": "用户核实三位数9xx夜线不进专用站；两位数94、98按实际进站方向收录。",
+      "sourceIds": [
+        "operator-review",
+        "amap-js",
+        "https://changzhou.8684.com.cn/x_a0d0c82c"
+      ]
+    },
+    {
+      "label": "39",
+      "decision": "outside",
+      "reason": "用户核实西林公园公交枢纽专用站台仅供快速公交使用。",
+      "sourceIds": [
+        "operator-review",
+        "amap-js",
+        "catalog",
+        "https://changzhou.8684.com.cn/x_ee131ebb"
+      ]
+    },
+    {
+      "label": "88",
+      "decision": "outside",
+      "reason": "用户核实西林公园公交枢纽专用站台仅供快速公交使用。",
+      "sourceIds": [
+        "operator-review",
+        "amap-js",
+        "catalog",
+        "https://changzhou.8684.com.cn/x_10e3f7ec"
+      ]
+    },
+    {
+      "label": "223",
+      "decision": "outside",
+      "reason": "用户核实西林公园公交枢纽专用站台仅供快速公交使用。",
+      "sourceIds": [
+        "operator-review",
+        "amap-js",
+        "catalog",
+        "https://changzhou.8684.com.cn/x_64b32d87"
+      ]
+    },
+    {
+      "label": "329",
+      "decision": "temporarily-suspended",
+      "reason": "9月8日起临时停运。共用西林公园枢纽也不构成专用站台停靠。",
+      "sourceIds": [
+        "czgj-1085629",
+        "operator-review",
+        "https://changzhou.8684.com.cn/x_3aa923fa"
+      ],
+      "effectiveFrom": "2026-09-08"
+    },
+    {
+      "label": "330",
+      "decision": "temporarily-suspended",
+      "reason": "9月8日起临时停运。共用西林公园枢纽也不构成专用站台停靠。",
+      "sourceIds": [
+        "czgj-1085629",
+        "operator-review",
+        "https://changzhou.8684.com.cn/x_aa3e18e3"
+      ],
+      "effectiveFrom": "2026-09-08"
+    },
+    {
+      "label": "95",
+      "decision": "outside",
+      "reason": "高德只在西林公园枢纽列出停运方向，用户已核实这里的专用上客站仅供快速公交。",
+      "sourceIds": [
+        "operator-review",
+        "amap-js"
+      ]
+    },
+    {
+      "label": "40区间",
+      "decision": "outside",
+      "reason": "独立短交路的高德站序未到正线的入选站台。",
+      "sourceIds": [
+        "amap-js"
+      ]
+    },
+    {
+      "label": "46区间",
+      "decision": "outside",
+      "reason": "独立短交路的高德站序未到正线的入选站台。",
+      "sourceIds": [
+        "amap-js"
+      ]
+    },
+    {
+      "label": "H3",
+      "decision": "deferred-by-owner",
+      "reason": "用户明确本版只按系统配套环线收录H1、H2。",
+      "sourceIds": [
+        "operator-review",
+        "h34",
+        "ring",
+        "https://changzhou.8684.com.cn/x_f782ec6c"
+      ]
+    },
+    {
+      "label": "H4",
+      "decision": "deferred-by-owner",
+      "reason": "用户明确本版只按系统配套环线收录H1、H2。",
+      "sourceIds": [
+        "operator-review",
+        "h34",
+        "ring",
+        "https://changzhou.8684.com.cn/x_37e32e28"
+      ]
+    },
+    {
+      "label": "B21",
+      "decision": "temporarily-suspended",
+      "reason": "五号线施工期间停运；高德仍能查到旧方向。",
+      "sourceIds": [
+        "czgj-1081824",
+        "amap-js"
+      ],
+      "effectiveFrom": "2024-10-26"
+    },
+    {
+      "label": "74B",
+      "decision": "temporarily-suspended",
+      "reason": "7月1日起临时停运。",
+      "sourceIds": [
+        "czgj-1083266"
+      ],
+      "effectiveFrom": "2025-07-01"
+    },
+    {
+      "label": "B16",
+      "decision": "historical",
+      "reason": "历史系统线路，2020年8月26日停运。",
+      "sourceIds": [
+        "historical",
+        "short"
+      ],
+      "effectiveFrom": "2020-08-26"
+    },
+    {
+      "label": "B19",
+      "decision": "historical",
+      "reason": "2018年8月26日起并入B1路运营。",
+      "sourceIds": [
+        "historical",
+        "short"
+      ],
+      "effectiveFrom": "2018-08-26"
+    },
+    {
+      "label": "B20",
+      "decision": "historical",
+      "reason": "曾开行或停运的线路，未取得当期运营证据。",
+      "sourceIds": [
+        "historical",
+        "short"
+      ]
+    },
+    {
+      "label": "Y6",
+      "decision": "historical",
+      "reason": "曾开行或停运的线路，未取得当期运营证据。",
+      "sourceIds": [
+        "historical",
+        "short"
+      ]
+    },
+    {
+      "label": "清明祭扫专线",
+      "decision": "seasonal",
+      "reason": "2026年春季有指定日期的运输服务。",
+      "sourceIds": [
+        "seasonal"
+      ]
+    },
+    {
+      "label": "Y1",
+      "decision": "outside",
+      "reason": "2026年2月12日起的文旅线站序未查到专用站。旧游1线曾在延陵路走廊进入BRT站台。",
+      "sourceIds": [
+        "czgj-1084593",
+        "old-y1",
+        "catalog",
+        "amap-js"
+      ],
+      "historicalCalls": [
+        {
+          "name": "天宁寺",
+          "bearing": "双向",
+          "effectiveFrom": null,
+          "effectiveUntil": null
+        },
+        {
+          "name": "文化宫",
+          "bearing": "双向",
+          "effectiveFrom": null,
+          "effectiveUntil": null
+        },
+        {
+          "name": "人民公园",
+          "bearing": "双向",
+          "effectiveFrom": null,
+          "effectiveUntil": null
+        },
+        {
+          "name": "瞿秋白纪念馆",
+          "bearing": "双向",
+          "effectiveFrom": null,
+          "effectiveUntil": null
+        },
+        {
+          "name": "怀德桥",
+          "bearing": "双向",
+          "effectiveFrom": null,
+          "effectiveUntil": null
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "kind": "platform-location",
+      "items": [
+        {
+          "platformId": "cz-p-dd7f9834d6553d",
+          "directionId": "cz-dir-320400010636",
+          "routeId": "cz-bus-40",
+          "name": "常恒花苑"
+        },
+        {
+          "platformId": "cz-p-8cfea4c09093e3",
+          "directionId": "cz-dir-320400010635",
+          "routeId": "cz-bus-40",
+          "name": "常恒花苑"
+        },
+        {
+          "platformId": "cz-p-b689815eff2698",
+          "directionId": "cz-dir-320400010635",
+          "routeId": "cz-bus-40",
+          "name": "龙江路赣江路"
+        },
+        {
+          "platformId": "cz-p-90e0ce1956ca38",
+          "directionId": "cz-dir-320400010971",
+          "routeId": "cz-bus-68",
+          "name": "站南路兰陵路"
+        },
+        {
+          "platformId": "cz-p-b7fa812f645821",
+          "directionId": "cz-dir-320400010972",
+          "routeId": "cz-bus-68",
+          "name": "站南路兰陵路"
+        },
+        {
+          "platformId": "cz-p-5c75c9c009bf7b",
+          "directionId": "cz-dir-320400011634",
+          "routeId": "cz-bus-3511",
+          "name": "虹西路漕溪路"
+        },
+        {
+          "platformId": "cz-p-74d49d515603e5",
+          "directionId": "cz-dir-320400011635",
+          "routeId": "cz-bus-3511",
+          "name": "虹西路漕溪路"
+        }
+      ],
+      "reason": "逐方向比对8684、高德线路、公交站点和地点检索。只找到小区、路口或对向站时保留空值。"
+    },
+    {
+      "kind": "temporary-curb",
+      "routeIds": [
+        "cz-bus-b11",
+        "cz-bus-b15",
+        "cz-bus-14",
+        "cz-bus-312"
+      ],
+      "name": "兰陵路人民路南行常规站",
+      "sourceIds": [
+        "czgj-1085894",
+        "amap-js"
+      ],
+      "reason": "改停方向有公告；南行位置采用高德14路方向返回值，同一高德站号也用于快速公交站，精确站位待复核。"
+    }
+  ],
+  "shapeOrderExceptions": [],
+  "b2TerminalReview": {
+    "routeId": "cz-bus-b2",
+    "method": "截图道路配准，坐标约值。图1弘汇路两端路口、东南转角判定比例与方向，图2按共同底图配准，站标落在高德青柳路西行线上。",
+    "sourceIds": [
+      "b2-arrival",
+      "b2-departure",
+      "amap-driving",
+      "czgj-1084346"
+    ],
+    "references": [
+      {
+        "directionId": "cz-dir-320400010935",
+        "stopIndex": 37,
+        "platformId": "cz-p-b1f0ee7a65afdb",
+        "amapOriginal": [
+          120.02543,
+          31.79195
+        ]
+      },
+      {
+        "directionId": "cz-dir-320400010936",
+        "stopIndex": 0,
+        "platformId": "cz-p-52c7331530c546",
+        "amapOriginal": [
+          120.022922,
+          31.792676
+        ]
+      }
+    ],
+    "note": "图1先沿弘诚路南行、右转青柳路向西下客，图2由青柳路向西开往西林公园。截图未给站牌实测经纬度。"
+  },
+  "stationDirectoryPages": [
+    {
+      "url": "https://changzhou.8684.com.cn/z_b20689c3",
+      "name": "武进公交中心站[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_24141de9",
+      "name": "武进汽车客运站[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_23fd11fb",
+      "name": "信息学院[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_dab922b9",
+      "name": "机电学院[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_70dfd63d",
+      "name": "工业学院(轻工学院)[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_b900e6ad",
+      "name": "纺织学院(二院阳湖院区西)[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_b7307b8a",
+      "name": "兰陵路延政路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_d63d80ba",
+      "name": "兰陵路长虹路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_47bd54f8",
+      "name": "兰陵路广电路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_23a0c0e5",
+      "name": "兰陵路人民路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_fdd67a5f",
+      "name": "兰陵路聚湖路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_98892679",
+      "name": "兰陵路中吴大道[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_c1ec0206",
+      "name": "兰陵路光华路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_b7daeb7f",
+      "name": "兰陵路劳动路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_a2b843fa",
+      "name": "劳动路广化街[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_e3471753",
+      "name": "西新桥[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_f9d71f46",
+      "name": "交通银行(通江路飞龙路)[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_6bd5682d",
+      "name": "通江路龙城大道[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_5ff69a63",
+      "name": "通江路太湖路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_5b387e81",
+      "name": "通江路河海路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_d9c63209",
+      "name": "通江路汉江路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_6df64e09",
+      "name": "通江路黄河路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_106d5a39",
+      "name": "常澄路龙栖路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_a7f43c04",
+      "name": "辽河路常澄路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_90793908",
+      "name": "辽河路通江路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_df813c37",
+      "name": "辽河路衡山路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_5d1ea7dc",
+      "name": "辽河路华山路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_c5a93f39",
+      "name": "辽河路长江路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_206767d0",
+      "name": "常州北站[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_80b0cb48",
+      "name": "西林公园公交枢纽[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_fd316387",
+      "name": "怀德路邹傅路[B]"
+    },
+    {
+      "url": "https://changzhou.8684.com.cn/z_8cf86d02",
+      "name": "怀德路龙江路[B]"
+    }
+  ],
+  "screenedDirectory": [
+    {
+      "label": "B1路",
+      "url": "https://changzhou.8684.com.cn/x_3f9e2a45",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 56
+    },
+    {
+      "label": "B2路",
+      "url": "https://changzhou.8684.com.cn/x_3ef02dd0",
+      "pageUpdated": "2025-12-17",
+      "parsedDirections": 2,
+      "markedCalls": 5
+    },
+    {
+      "label": "H1路",
+      "url": "https://changzhou.8684.com.cn/x_683aebf8",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 0,
+      "markedCalls": 0
+    },
+    {
+      "label": "H2路",
+      "url": "https://changzhou.8684.com.cn/x_26940254",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 0,
+      "markedCalls": 0
+    },
+    {
+      "label": "B10路",
+      "url": "https://changzhou.8684.com.cn/x_d1dd93eb",
+      "pageUpdated": "2025-08-06",
+      "parsedDirections": 2,
+      "markedCalls": 4
+    },
+    {
+      "label": "B11路",
+      "url": "https://changzhou.8684.com.cn/x_c3005ecd",
+      "pageUpdated": "2026-09-30",
+      "parsedDirections": 2,
+      "markedCalls": 11
+    },
+    {
+      "label": "B12路",
+      "url": "https://changzhou.8684.com.cn/x_d4f1cbfa",
+      "pageUpdated": "2026-09-14",
+      "parsedDirections": 2,
+      "markedCalls": 3
+    },
+    {
+      "label": "B13路",
+      "url": "https://changzhou.8684.com.cn/x_eb55f4fa",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 9
+    },
+    {
+      "label": "B15路",
+      "url": "https://changzhou.8684.com.cn/x_322f8854",
+      "pageUpdated": "2026-09-30",
+      "parsedDirections": 2,
+      "markedCalls": 7
+    },
+    {
+      "label": "B18路",
+      "url": "https://changzhou.8684.com.cn/x_692ebb95",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 4
+    },
+    {
+      "label": "B22路",
+      "url": "https://changzhou.8684.com.cn/x_1dc114c2",
+      "pageUpdated": "2026-09-14",
+      "parsedDirections": 2,
+      "markedCalls": 5
+    },
+    {
+      "label": "B23路",
+      "url": "https://changzhou.8684.com.cn/x_c7098374",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "B1路区间",
+      "url": "https://changzhou.8684.com.cn/x_8b3e9298",
+      "pageUpdated": "2026-09-14",
+      "parsedDirections": 2,
+      "markedCalls": 10
+    },
+    {
+      "label": "W1路",
+      "url": "https://changzhou.8684.com.cn/x_1e6794cb",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "W2路",
+      "url": "https://changzhou.8684.com.cn/x_779cbe38",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "W3路",
+      "url": "https://changzhou.8684.com.cn/x_85808c10",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "W6路",
+      "url": "https://changzhou.8684.com.cn/x_fe994464",
+      "pageUpdated": "2025-08-20",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "W7路",
+      "url": "https://changzhou.8684.com.cn/x_62a17f5d",
+      "pageUpdated": "2026-10-26",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "W9路",
+      "url": "https://changzhou.8684.com.cn/x_8328aea6",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "703路",
+      "url": "https://changzhou.8684.com.cn/x_a4a28107",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "704路",
+      "url": "https://changzhou.8684.com.cn/x_b7e1b6b2",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "W10路",
+      "url": "https://changzhou.8684.com.cn/x_6b3502cd",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "W11路",
+      "url": "https://changzhou.8684.com.cn/x_46b407fc",
+      "pageUpdated": "2026-01-28",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "W12路",
+      "url": "https://changzhou.8684.com.cn/x_cf17577e",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 0,
+      "markedCalls": 0
+    },
+    {
+      "label": "W13路",
+      "url": "https://changzhou.8684.com.cn/x_84f2d51d",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "W17路",
+      "url": "https://changzhou.8684.com.cn/x_11c97415",
+      "pageUpdated": "2026-11-04",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "W18路",
+      "url": "https://changzhou.8684.com.cn/x_acb3fd18",
+      "pageUpdated": "2026-11-04",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "W19路",
+      "url": "https://changzhou.8684.com.cn/x_fea76f02",
+      "pageUpdated": "2026-10-27",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交1号线",
+      "url": "https://changzhou.8684.com.cn/x_e51f2367",
+      "pageUpdated": "2025-10-27",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交2号线",
+      "url": "https://changzhou.8684.com.cn/x_ab31d7a0",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交4号线",
+      "url": "https://changzhou.8684.com.cn/x_fe86e3f8",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交5号线",
+      "url": "https://changzhou.8684.com.cn/x_56cae13f",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交6号线",
+      "url": "https://changzhou.8684.com.cn/x_2f550218",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交7号线",
+      "url": "https://changzhou.8684.com.cn/x_d336e6bb",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交11号线",
+      "url": "https://changzhou.8684.com.cn/x_6ba0b558",
+      "pageUpdated": "2026-05-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交12号线",
+      "url": "https://changzhou.8684.com.cn/x_b5c8e837",
+      "pageUpdated": "2026-05-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交13号线",
+      "url": "https://changzhou.8684.com.cn/x_0af832b1",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交14号线",
+      "url": "https://changzhou.8684.com.cn/x_2c8cbc3b",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交15号线",
+      "url": "https://changzhou.8684.com.cn/x_b6523601",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交17号线",
+      "url": "https://changzhou.8684.com.cn/x_b69899d7",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交20号线",
+      "url": "https://changzhou.8684.com.cn/x_865bc996",
+      "pageUpdated": "2025-09-01",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交21号线",
+      "url": "https://changzhou.8684.com.cn/x_0666e090",
+      "pageUpdated": "2025-09-01",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交22号线",
+      "url": "https://changzhou.8684.com.cn/x_d42f0555",
+      "pageUpdated": "2025-09-01",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交23号线",
+      "url": "https://changzhou.8684.com.cn/x_ba056ac6",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交25号线",
+      "url": "https://changzhou.8684.com.cn/x_bc589a00",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交26号线",
+      "url": "https://changzhou.8684.com.cn/x_331d8ca0",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交27号线",
+      "url": "https://changzhou.8684.com.cn/x_69ec0dda",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交28号线",
+      "url": "https://changzhou.8684.com.cn/x_a75c9803",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "校园公交29号线",
+      "url": "https://changzhou.8684.com.cn/x_84b96ad8",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 0,
+      "markedCalls": 0
+    },
+    {
+      "label": "85路(常泰专线)",
+      "url": "https://changzhou.8684.com.cn/x_653c0f7f",
+      "pageUpdated": "2025-09-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "武进经发区夜班专线",
+      "url": "https://changzhou.8684.com.cn/x_a5ce9ee9",
+      "pageUpdated": "2026-10-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "清明祭扫专线一号线",
+      "url": "https://changzhou.8684.com.cn/x_fff7907e",
+      "pageUpdated": "2025-08-06",
+      "parsedDirections": 0,
+      "markedCalls": 0
+    },
+    {
+      "label": "清明祭扫专线二号线",
+      "url": "https://changzhou.8684.com.cn/x_262f26a9",
+      "pageUpdated": "2025-10-14",
+      "parsedDirections": 0,
+      "markedCalls": 0
+    },
+    {
+      "label": "清明祭扫专线四号线",
+      "url": "https://changzhou.8684.com.cn/x_da40a802",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 0,
+      "markedCalls": 0
+    },
+    {
+      "label": "280路(助残专线)",
+      "url": "https://changzhou.8684.com.cn/x_a5187570",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "701路(人才专线)",
+      "url": "https://changzhou.8684.com.cn/x_3ff1a275",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "702路(人才专线)",
+      "url": "https://changzhou.8684.com.cn/x_9fcf1df0",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "T100路(红色专线)",
+      "url": "https://changzhou.8684.com.cn/x_75e0db79",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "安家区域云公交",
+      "url": "https://changzhou.8684.com.cn/x_10e9b74e",
+      "pageUpdated": "2026-03-30",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "牛塘区域云公交",
+      "url": "https://changzhou.8684.com.cn/x_76d37339",
+      "pageUpdated": "2026-09-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "西夏墅区域云公交",
+      "url": "https://changzhou.8684.com.cn/x_68ee7d9e",
+      "pageUpdated": "2026-04-07",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "前黄区域云公交1号线",
+      "url": "https://changzhou.8684.com.cn/x_82b38dce",
+      "pageUpdated": "2026-11-11",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "前黄区域云公交2号线",
+      "url": "https://changzhou.8684.com.cn/x_2144eade",
+      "pageUpdated": "2026-11-11",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "前黄区域云公交3号线",
+      "url": "https://changzhou.8684.com.cn/x_46ccfb6f",
+      "pageUpdated": "2026-11-11",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "前黄区域云公交4号线",
+      "url": "https://changzhou.8684.com.cn/x_c63ef0dd",
+      "pageUpdated": "2026-11-11",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "前黄区域云公交5号线",
+      "url": "https://changzhou.8684.com.cn/x_dcc6b3c2",
+      "pageUpdated": "2026-11-11",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "前黄区域云公交6号线",
+      "url": "https://changzhou.8684.com.cn/x_21ef459a",
+      "pageUpdated": "2026-11-11",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "嘉泽区域云公交1号线",
+      "url": "https://changzhou.8684.com.cn/x_84a0d0f6",
+      "pageUpdated": "2026-04-27",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "嘉泽区域云公交2号线",
+      "url": "https://changzhou.8684.com.cn/x_89f42a88",
+      "pageUpdated": "2026-09-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "嘉泽区域云公交3号线",
+      "url": "https://changzhou.8684.com.cn/x_9fae2acc",
+      "pageUpdated": "2026-04-27",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "嘉泽区域云公交4号线",
+      "url": "https://changzhou.8684.com.cn/x_5dc42f99",
+      "pageUpdated": "2026-04-27",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "孟河区域云公交1号线",
+      "url": "https://changzhou.8684.com.cn/x_fcf107f2",
+      "pageUpdated": "2026-04-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "孟河区域云公交2号线",
+      "url": "https://changzhou.8684.com.cn/x_0faa41b2",
+      "pageUpdated": "2026-04-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "孟河区域云公交3号线",
+      "url": "https://changzhou.8684.com.cn/x_2ec9083c",
+      "pageUpdated": "2026-04-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "孟河区域云公交4号线",
+      "url": "https://changzhou.8684.com.cn/x_1c088f63",
+      "pageUpdated": "2026-04-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "洛阳区域云公交1号线",
+      "url": "https://changzhou.8684.com.cn/x_edbea1fd",
+      "pageUpdated": "2026-11-11",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "洛阳区域云公交2号线",
+      "url": "https://changzhou.8684.com.cn/x_0c958cde",
+      "pageUpdated": "2026-11-11",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "洛阳区域云公交3号线",
+      "url": "https://changzhou.8684.com.cn/x_7ac9101d",
+      "pageUpdated": "2026-11-11",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "湟里区域云公交1号线",
+      "url": "https://changzhou.8684.com.cn/x_fcd4e9b7",
+      "pageUpdated": "2026-04-13",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "湟里区域云公交2号线",
+      "url": "https://changzhou.8684.com.cn/x_5d935296",
+      "pageUpdated": "2026-04-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "湟里区域云公交3号线",
+      "url": "https://changzhou.8684.com.cn/x_8a86a280",
+      "pageUpdated": "2026-04-13",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "湟里区域云公交4号线",
+      "url": "https://changzhou.8684.com.cn/x_500ab755",
+      "pageUpdated": "2026-04-13",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "湟里区域云公交5号线",
+      "url": "https://changzhou.8684.com.cn/x_d6e13ea1",
+      "pageUpdated": "2026-04-13",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "郑陆区域云公交1号线",
+      "url": "https://changzhou.8684.com.cn/x_a2794e74",
+      "pageUpdated": "2026-10-19",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "郑陆区域云公交2号线",
+      "url": "https://changzhou.8684.com.cn/x_408c755b",
+      "pageUpdated": "2026-10-19",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "郑陆区域云公交3号线",
+      "url": "https://changzhou.8684.com.cn/x_0036aaa8",
+      "pageUpdated": "2026-10-19",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "1路",
+      "url": "https://changzhou.8684.com.cn/x_24f5dad9",
+      "pageUpdated": "2026-09-14",
+      "parsedDirections": 2,
+      "markedCalls": 4
+    },
+    {
+      "label": "2路",
+      "url": "https://changzhou.8684.com.cn/x_5cbfef9e",
+      "pageUpdated": "2026-05-22",
+      "parsedDirections": 2,
+      "markedCalls": 1
+    },
+    {
+      "label": "6路",
+      "url": "https://changzhou.8684.com.cn/x_9872077a",
+      "pageUpdated": "2026-09-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "7路",
+      "url": "https://changzhou.8684.com.cn/x_5e1f529a",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "8路",
+      "url": "https://changzhou.8684.com.cn/x_3dfcd0fb",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "9路",
+      "url": "https://changzhou.8684.com.cn/x_03903df9",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "10路",
+      "url": "https://changzhou.8684.com.cn/x_8234e473",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "11路",
+      "url": "https://changzhou.8684.com.cn/x_94d65922",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "12路",
+      "url": "https://changzhou.8684.com.cn/x_27905c0e",
+      "pageUpdated": "2026-03-23",
+      "parsedDirections": 2,
+      "markedCalls": 1
+    },
+    {
+      "label": "14路",
+      "url": "https://changzhou.8684.com.cn/x_be53b447",
+      "pageUpdated": "2026-10-26",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "16路",
+      "url": "https://changzhou.8684.com.cn/x_968a4331",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "19路",
+      "url": "https://changzhou.8684.com.cn/x_74a4f39a",
+      "pageUpdated": "2026-10-08",
+      "parsedDirections": 2,
+      "markedCalls": 1
+    },
+    {
+      "label": "20路",
+      "url": "https://changzhou.8684.com.cn/x_5085a6b6",
+      "pageUpdated": "2026-03-19",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "21路",
+      "url": "https://changzhou.8684.com.cn/x_2c5a63e1",
+      "pageUpdated": "2025-11-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "23路",
+      "url": "https://changzhou.8684.com.cn/x_3afc1045",
+      "pageUpdated": "2026-05-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "24路",
+      "url": "https://changzhou.8684.com.cn/x_c5168e8c",
+      "pageUpdated": "2026-09-30",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "25路",
+      "url": "https://changzhou.8684.com.cn/x_dccb5bd9",
+      "pageUpdated": "2026-09-30",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "28路",
+      "url": "https://changzhou.8684.com.cn/x_02c1ddbc",
+      "pageUpdated": "2026-09-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "29路",
+      "url": "https://changzhou.8684.com.cn/x_edef8eba",
+      "pageUpdated": "2025-08-06",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "31路",
+      "url": "https://changzhou.8684.com.cn/x_7b96b565",
+      "pageUpdated": "2026-09-14",
+      "parsedDirections": 2,
+      "markedCalls": 4
+    },
+    {
+      "label": "33路",
+      "url": "https://changzhou.8684.com.cn/x_4a4c5b03",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "38路",
+      "url": "https://changzhou.8684.com.cn/x_9f55d40a",
+      "pageUpdated": "2026-01-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "39路",
+      "url": "https://changzhou.8684.com.cn/x_ee131ebb",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "42路",
+      "url": "https://changzhou.8684.com.cn/x_2850d775",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "43路",
+      "url": "https://changzhou.8684.com.cn/x_66101de2",
+      "pageUpdated": "2026-09-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "45路",
+      "url": "https://changzhou.8684.com.cn/x_5061d3f0",
+      "pageUpdated": "2026-09-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "46路",
+      "url": "https://changzhou.8684.com.cn/x_bf833861",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "47路",
+      "url": "https://changzhou.8684.com.cn/x_6677bc9b",
+      "pageUpdated": "2025-08-29",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "50路",
+      "url": "https://changzhou.8684.com.cn/x_9c651164",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "51路",
+      "url": "https://changzhou.8684.com.cn/x_6217ed51",
+      "pageUpdated": "2026-10-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "52路",
+      "url": "https://changzhou.8684.com.cn/x_44e3be3c",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "53路",
+      "url": "https://changzhou.8684.com.cn/x_11c3473f",
+      "pageUpdated": "2026-09-16",
+      "parsedDirections": 2,
+      "markedCalls": 1
+    },
+    {
+      "label": "55路",
+      "url": "https://changzhou.8684.com.cn/x_2f06327c",
+      "pageUpdated": "2026-10-26",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "56路",
+      "url": "https://changzhou.8684.com.cn/x_c21fa092",
+      "pageUpdated": "2026-01-26",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "61路",
+      "url": "https://changzhou.8684.com.cn/x_1316fd03",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "67路",
+      "url": "https://changzhou.8684.com.cn/x_9021e276",
+      "pageUpdated": "2026-10-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "69路",
+      "url": "https://changzhou.8684.com.cn/x_60600469",
+      "pageUpdated": "2026-09-30",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "71路",
+      "url": "https://changzhou.8684.com.cn/x_486c1be4",
+      "pageUpdated": "2026-10-28",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "74路",
+      "url": "https://changzhou.8684.com.cn/x_708872c4",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 1
+    },
+    {
+      "label": "75路",
+      "url": "https://changzhou.8684.com.cn/x_26c1a099",
+      "pageUpdated": "2026-09-30",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "77路",
+      "url": "https://changzhou.8684.com.cn/x_a5714244",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "78路",
+      "url": "https://changzhou.8684.com.cn/x_cfae23fd",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "90路",
+      "url": "https://changzhou.8684.com.cn/x_852ff4bf",
+      "pageUpdated": "2026-05-28",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "94路",
+      "url": "https://changzhou.8684.com.cn/x_533b2f4e",
+      "pageUpdated": "2025-09-01",
+      "parsedDirections": 2,
+      "markedCalls": 4
+    },
+    {
+      "label": "96路",
+      "url": "https://changzhou.8684.com.cn/x_7fda4c68",
+      "pageUpdated": "2026-04-27",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "98路",
+      "url": "https://changzhou.8684.com.cn/x_2cdd3e3b",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "99路",
+      "url": "https://changzhou.8684.com.cn/x_163be369",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "H3路",
+      "url": "https://changzhou.8684.com.cn/x_f782ec6c",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 0,
+      "markedCalls": 0
+    },
+    {
+      "label": "H4路",
+      "url": "https://changzhou.8684.com.cn/x_37e32e28",
+      "pageUpdated": "2026-09-30",
+      "parsedDirections": 0,
+      "markedCalls": 0
+    },
+    {
+      "label": "K5路",
+      "url": "https://changzhou.8684.com.cn/x_8d9d9bba",
+      "pageUpdated": "2025-11-11",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "4路",
+      "url": "https://changzhou.8684.com.cn/x_83220a65",
+      "pageUpdated": "2026-12-07",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "5路",
+      "url": "https://changzhou.8684.com.cn/x_b1c60aa8",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "15路",
+      "url": "https://changzhou.8684.com.cn/x_e446c4e6",
+      "pageUpdated": "2026-10-26",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "17路",
+      "url": "https://changzhou.8684.com.cn/x_4177a33a",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "18路",
+      "url": "https://changzhou.8684.com.cn/x_bfe4a3eb",
+      "pageUpdated": "2025-09-30",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "22路",
+      "url": "https://changzhou.8684.com.cn/x_2ec222fa",
+      "pageUpdated": "2025-11-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "26路",
+      "url": "https://changzhou.8684.com.cn/x_591a3aa1",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "27路",
+      "url": "https://changzhou.8684.com.cn/x_f5ffbb57",
+      "pageUpdated": "2025-07-18",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "30路",
+      "url": "https://changzhou.8684.com.cn/x_51450128",
+      "pageUpdated": "2026-11-30",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "32路",
+      "url": "https://changzhou.8684.com.cn/x_a4ab317b",
+      "pageUpdated": "2026-11-13",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "34路",
+      "url": "https://changzhou.8684.com.cn/x_153e7445",
+      "pageUpdated": "2026-12-07",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "35路",
+      "url": "https://changzhou.8684.com.cn/x_46d69474",
+      "pageUpdated": "2026-06-02",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "36路",
+      "url": "https://changzhou.8684.com.cn/x_a21de174",
+      "pageUpdated": "2025-12-05",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "40路",
+      "url": "https://changzhou.8684.com.cn/x_e24a88e0",
+      "pageUpdated": "2026-09-14",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "41路",
+      "url": "https://changzhou.8684.com.cn/x_5396995e",
+      "pageUpdated": "2026-12-07",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "44路",
+      "url": "https://changzhou.8684.com.cn/x_654abdd2",
+      "pageUpdated": "2026-06-02",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "48路",
+      "url": "https://changzhou.8684.com.cn/x_a02dabe5",
+      "pageUpdated": "2026-11-24",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "54路",
+      "url": "https://changzhou.8684.com.cn/x_f0a2a9b8",
+      "pageUpdated": "2026-01-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "57路",
+      "url": "https://changzhou.8684.com.cn/x_c12d9253",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "59路",
+      "url": "https://changzhou.8684.com.cn/x_6fec95c3",
+      "pageUpdated": "2026-05-29",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "62路",
+      "url": "https://changzhou.8684.com.cn/x_582dd287",
+      "pageUpdated": "2026-10-10",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "63路",
+      "url": "https://changzhou.8684.com.cn/x_f1e7b0ee",
+      "pageUpdated": "2026-10-26",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "64路",
+      "url": "https://changzhou.8684.com.cn/x_95dd128c",
+      "pageUpdated": "2026-10-10",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "65路",
+      "url": "https://changzhou.8684.com.cn/x_bbf7ef59",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "66路",
+      "url": "https://changzhou.8684.com.cn/x_721a3756",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "68路",
+      "url": "https://changzhou.8684.com.cn/x_f0382ac6",
+      "pageUpdated": "2026-09-16",
+      "parsedDirections": 2,
+      "markedCalls": 3
+    },
+    {
+      "label": "70路",
+      "url": "https://changzhou.8684.com.cn/x_d2424ac1",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "72路",
+      "url": "https://changzhou.8684.com.cn/x_2169a83a",
+      "pageUpdated": "2026-10-26",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "73路",
+      "url": "https://changzhou.8684.com.cn/x_3ed404c5",
+      "pageUpdated": "2026-10-26",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "76路",
+      "url": "https://changzhou.8684.com.cn/x_7cb2c766",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "79路",
+      "url": "https://changzhou.8684.com.cn/x_ab4762e4",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "88路",
+      "url": "https://changzhou.8684.com.cn/x_10e3f7ec",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "89路",
+      "url": "https://changzhou.8684.com.cn/x_bd2819f5",
+      "pageUpdated": "2026-09-30",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "92路",
+      "url": "https://changzhou.8684.com.cn/x_da60863b",
+      "pageUpdated": "2025-11-24",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "93路",
+      "url": "https://changzhou.8684.com.cn/x_af6a47d1",
+      "pageUpdated": "2026-10-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "97路",
+      "url": "https://changzhou.8684.com.cn/x_3034e497",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "K1路",
+      "url": "https://changzhou.8684.com.cn/x_aa3888fc",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "K3路",
+      "url": "https://changzhou.8684.com.cn/x_64b6db81",
+      "pageUpdated": "2026-01-30",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "111路",
+      "url": "https://changzhou.8684.com.cn/x_5412dd01",
+      "pageUpdated": "2026-11-13",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "204路",
+      "url": "https://changzhou.8684.com.cn/x_bd9160f2",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "208路",
+      "url": "https://changzhou.8684.com.cn/x_c9f490bf",
+      "pageUpdated": "2026-10-19",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "209路",
+      "url": "https://changzhou.8684.com.cn/x_46fb88fc",
+      "pageUpdated": "2026-10-19",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "223路",
+      "url": "https://changzhou.8684.com.cn/x_64b32d87",
+      "pageUpdated": "2025-08-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "234路",
+      "url": "https://changzhou.8684.com.cn/x_956f8d3d",
+      "pageUpdated": "2026-09-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "237路",
+      "url": "https://changzhou.8684.com.cn/x_84ac6394",
+      "pageUpdated": "2026-11-09",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "241路",
+      "url": "https://changzhou.8684.com.cn/x_341fabdd",
+      "pageUpdated": "2026-01-07",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "243路",
+      "url": "https://changzhou.8684.com.cn/x_ba747ddb",
+      "pageUpdated": "2026-06-02",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "255路",
+      "url": "https://changzhou.8684.com.cn/x_c688a9f2",
+      "pageUpdated": "2026-11-11",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "268路",
+      "url": "https://changzhou.8684.com.cn/x_63e817da",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "269路",
+      "url": "https://changzhou.8684.com.cn/x_be5132fe",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "901路",
+      "url": "https://changzhou.8684.com.cn/x_79192953",
+      "pageUpdated": "2026-01-07",
+      "parsedDirections": 0,
+      "markedCalls": 0
+    },
+    {
+      "label": "902路",
+      "url": "https://changzhou.8684.com.cn/x_f48371dd",
+      "pageUpdated": "2026-03-24",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "903路",
+      "url": "https://changzhou.8684.com.cn/x_754e0896",
+      "pageUpdated": "2026-03-26",
+      "parsedDirections": 2,
+      "markedCalls": 1
+    },
+    {
+      "label": "904路",
+      "url": "https://changzhou.8684.com.cn/x_a0d0c82c",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 0,
+      "markedCalls": 0
+    },
+    {
+      "label": "Y1路(游1)",
+      "url": "https://changzhou.8684.com.cn/x_624bb58b",
+      "pageUpdated": "2026-02-12",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "Y2路(游2)",
+      "url": "https://changzhou.8684.com.cn/x_82d63a89",
+      "pageUpdated": "2025-10-31",
+      "parsedDirections": 2,
+      "markedCalls": 4
+    },
+    {
+      "label": "Y3路(游3)",
+      "url": "https://changzhou.8684.com.cn/x_4296fd49",
+      "pageUpdated": "2026-05-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "323路",
+      "url": "https://changzhou.8684.com.cn/x_7929dcf2",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "325路",
+      "url": "https://changzhou.8684.com.cn/x_b7850441",
+      "pageUpdated": "2026-03-04",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "551路",
+      "url": "https://changzhou.8684.com.cn/x_bd5688f4",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "553路",
+      "url": "https://changzhou.8684.com.cn/x_6f4a3d58",
+      "pageUpdated": "2026-09-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "554路",
+      "url": "https://changzhou.8684.com.cn/x_0a8b63a5",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 0,
+      "markedCalls": 0
+    },
+    {
+      "label": "555路",
+      "url": "https://changzhou.8684.com.cn/x_a46114ff",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "556路",
+      "url": "https://changzhou.8684.com.cn/x_67882091",
+      "pageUpdated": "2025-11-24",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "557路",
+      "url": "https://changzhou.8684.com.cn/x_c708ac47",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "558路",
+      "url": "https://changzhou.8684.com.cn/x_72029f21",
+      "pageUpdated": "2025-12-10",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "560路",
+      "url": "https://changzhou.8684.com.cn/x_597d9da5",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "地铁1号线",
+      "url": "https://changzhou.8684.com.cn/x_4640fc03",
+      "pageUpdated": "2026-05-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "地铁2号线",
+      "url": "https://changzhou.8684.com.cn/x_9ecf5287",
+      "pageUpdated": "2026-05-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "J201路",
+      "url": "https://changzhou.8684.com.cn/x_56fc3d32",
+      "pageUpdated": "2025-07-15",
+      "parsedDirections": 0,
+      "markedCalls": 0
+    },
+    {
+      "label": "J205路",
+      "url": "https://changzhou.8684.com.cn/x_fc1e6594",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "91路",
+      "url": "https://changzhou.8684.com.cn/x_4967b27f",
+      "pageUpdated": "2025-11-24",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "222路",
+      "url": "https://changzhou.8684.com.cn/x_8a1061f1",
+      "pageUpdated": "2025-09-29",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "233路",
+      "url": "https://changzhou.8684.com.cn/x_eeabe27a",
+      "pageUpdated": "2026-05-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "236路",
+      "url": "https://changzhou.8684.com.cn/x_e55cfa7a",
+      "pageUpdated": "2026-04-03",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "257路",
+      "url": "https://changzhou.8684.com.cn/x_8ebb4298",
+      "pageUpdated": "2026-05-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "263路",
+      "url": "https://changzhou.8684.com.cn/x_5531d2a0",
+      "pageUpdated": "2026-05-28",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "264路",
+      "url": "https://changzhou.8684.com.cn/x_dbe20fad",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "270路",
+      "url": "https://changzhou.8684.com.cn/x_7c3d1227",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "273路",
+      "url": "https://changzhou.8684.com.cn/x_54d90206",
+      "pageUpdated": "2026-05-15",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "275路",
+      "url": "https://changzhou.8684.com.cn/x_f9cfc55e",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "276路",
+      "url": "https://changzhou.8684.com.cn/x_ae7cf81a",
+      "pageUpdated": "2025-11-24",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "277路",
+      "url": "https://changzhou.8684.com.cn/x_20d96be9",
+      "pageUpdated": "2025-11-24",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "282路",
+      "url": "https://changzhou.8684.com.cn/x_8bd997ea",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "290路",
+      "url": "https://changzhou.8684.com.cn/x_21b49ee8",
+      "pageUpdated": "2026-04-27",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "291路",
+      "url": "https://changzhou.8684.com.cn/x_a985b896",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "292路",
+      "url": "https://changzhou.8684.com.cn/x_ca032aad",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "297路",
+      "url": "https://changzhou.8684.com.cn/x_da5c7336",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "300路",
+      "url": "https://changzhou.8684.com.cn/x_ff25ea51",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "304路",
+      "url": "https://changzhou.8684.com.cn/x_a6f4c833",
+      "pageUpdated": "2026-11-12",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "331路",
+      "url": "https://changzhou.8684.com.cn/x_7a1d944f",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "332路",
+      "url": "https://changzhou.8684.com.cn/x_560e7cd1",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "333路",
+      "url": "https://changzhou.8684.com.cn/x_872868ee",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "335路",
+      "url": "https://changzhou.8684.com.cn/x_5a185649",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "336路",
+      "url": "https://changzhou.8684.com.cn/x_87cdce93",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "337路",
+      "url": "https://changzhou.8684.com.cn/x_0d04d51a",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "533路",
+      "url": "https://changzhou.8684.com.cn/x_65752637",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "91A路",
+      "url": "https://changzhou.8684.com.cn/x_8eb168c2",
+      "pageUpdated": "2026-05-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "233A路",
+      "url": "https://changzhou.8684.com.cn/x_4cda2fa0",
+      "pageUpdated": "2026-05-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "273A路",
+      "url": "https://changzhou.8684.com.cn/x_a780054f",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "276A路",
+      "url": "https://changzhou.8684.com.cn/x_29e6095e",
+      "pageUpdated": "2025-11-24",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "277A路",
+      "url": "https://changzhou.8684.com.cn/x_1eb1abf2",
+      "pageUpdated": "2025-11-24",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "337A路",
+      "url": "https://changzhou.8684.com.cn/x_a396e331",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "330路",
+      "url": "https://changzhou.8684.com.cn/x_aa3e18e3",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "220路",
+      "url": "https://changzhou.8684.com.cn/x_d397d994",
+      "pageUpdated": "2026-10-26",
+      "parsedDirections": 2,
+      "markedCalls": 1
+    },
+    {
+      "label": "230路",
+      "url": "https://changzhou.8684.com.cn/x_4c67547b",
+      "pageUpdated": "2026-05-28",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "310路",
+      "url": "https://changzhou.8684.com.cn/x_eaf1f702",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "320路",
+      "url": "https://changzhou.8684.com.cn/x_c9d7f5e9",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "510路",
+      "url": "https://changzhou.8684.com.cn/x_dfc6baf6",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "260路",
+      "url": "https://changzhou.8684.com.cn/x_d994b0ec",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "210路",
+      "url": "https://changzhou.8684.com.cn/x_6b4cbcb4",
+      "pageUpdated": "2026-10-10",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "271路",
+      "url": "https://changzhou.8684.com.cn/x_81b0dda7",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 1
+    },
+    {
+      "label": "501路",
+      "url": "https://changzhou.8684.com.cn/x_90e2ca26",
+      "pageUpdated": "2026-09-30",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "231路",
+      "url": "https://changzhou.8684.com.cn/x_9871d8f1",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "202路",
+      "url": "https://changzhou.8684.com.cn/x_a259032b",
+      "pageUpdated": "2025-11-24",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "272路",
+      "url": "https://changzhou.8684.com.cn/x_0ed09fd2",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "212路",
+      "url": "https://changzhou.8684.com.cn/x_e1db42d0",
+      "pageUpdated": "2026-10-12",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "232路",
+      "url": "https://changzhou.8684.com.cn/x_34e0c551",
+      "pageUpdated": "2026-10-12",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "302路",
+      "url": "https://changzhou.8684.com.cn/x_29b723df",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "312路",
+      "url": "https://changzhou.8684.com.cn/x_05db550f",
+      "pageUpdated": "2026-03-19",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "502路",
+      "url": "https://changzhou.8684.com.cn/x_bf5f1b54",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 1
+    },
+    {
+      "label": "293路",
+      "url": "https://changzhou.8684.com.cn/x_96b84557",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "213路",
+      "url": "https://changzhou.8684.com.cn/x_57999dc2",
+      "pageUpdated": "2026-01-26",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "303路",
+      "url": "https://changzhou.8684.com.cn/x_d482bab8",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "284路",
+      "url": "https://changzhou.8684.com.cn/x_fb1b3e53",
+      "pageUpdated": "2026-10-10",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "294路",
+      "url": "https://changzhou.8684.com.cn/x_271fc23f",
+      "pageUpdated": "2026-05-28",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "534路",
+      "url": "https://changzhou.8684.com.cn/x_7d51c470",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "214路",
+      "url": "https://changzhou.8684.com.cn/x_a15a8066",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "535路",
+      "url": "https://changzhou.8684.com.cn/x_22312967",
+      "pageUpdated": "2026-09-30",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "205路",
+      "url": "https://changzhou.8684.com.cn/x_a27097d9",
+      "pageUpdated": "2026-11-02",
+      "parsedDirections": 2,
+      "markedCalls": 1
+    },
+    {
+      "label": "225路",
+      "url": "https://changzhou.8684.com.cn/x_6251c7e6",
+      "pageUpdated": "2025-11-19",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "315路",
+      "url": "https://changzhou.8684.com.cn/x_2fffc0b2",
+      "pageUpdated": "2026-05-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "215路",
+      "url": "https://changzhou.8684.com.cn/x_842157fc",
+      "pageUpdated": "2026-05-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "305路",
+      "url": "https://changzhou.8684.com.cn/x_5df17144",
+      "pageUpdated": "2026-11-12",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "226路",
+      "url": "https://changzhou.8684.com.cn/x_8fad7587",
+      "pageUpdated": "2026-04-20",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "326路",
+      "url": "https://changzhou.8684.com.cn/x_7db2420c",
+      "pageUpdated": "2026-09-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "206路",
+      "url": "https://changzhou.8684.com.cn/x_bf71c1d5",
+      "pageUpdated": "2026-09-30",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "216路",
+      "url": "https://changzhou.8684.com.cn/x_535e24bc",
+      "pageUpdated": "2026-05-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "536路",
+      "url": "https://changzhou.8684.com.cn/x_eda01a5e",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "306路",
+      "url": "https://changzhou.8684.com.cn/x_542aecce",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "267路",
+      "url": "https://changzhou.8684.com.cn/x_9410cee4",
+      "pageUpdated": "2025-08-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "207路",
+      "url": "https://changzhou.8684.com.cn/x_989379ea",
+      "pageUpdated": "2025-08-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "287路",
+      "url": "https://changzhou.8684.com.cn/x_d344ef13",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "527路",
+      "url": "https://changzhou.8684.com.cn/x_7ce10843",
+      "pageUpdated": "2026-11-23",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "217路",
+      "url": "https://changzhou.8684.com.cn/x_46fd9870",
+      "pageUpdated": "2026-09-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "307路",
+      "url": "https://changzhou.8684.com.cn/x_f2aaa9d0",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "517路",
+      "url": "https://changzhou.8684.com.cn/x_f6f43ee1",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "518路",
+      "url": "https://changzhou.8684.com.cn/x_a79aa0a0",
+      "pageUpdated": "2026-10-10",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "288路",
+      "url": "https://changzhou.8684.com.cn/x_1510f5e0",
+      "pageUpdated": "2026-09-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "218路",
+      "url": "https://changzhou.8684.com.cn/x_1661432f",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "538路",
+      "url": "https://changzhou.8684.com.cn/x_9cbc7201",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "528路",
+      "url": "https://changzhou.8684.com.cn/x_670e9ed9",
+      "pageUpdated": "2026-09-14",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "258路",
+      "url": "https://changzhou.8684.com.cn/x_af3a3c12",
+      "pageUpdated": "2026-05-20",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "229路",
+      "url": "https://changzhou.8684.com.cn/x_04f068e2",
+      "pageUpdated": "2026-01-26",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "529路",
+      "url": "https://changzhou.8684.com.cn/x_9e33a42a",
+      "pageUpdated": "2026-03-19",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "319路",
+      "url": "https://changzhou.8684.com.cn/x_05428efa",
+      "pageUpdated": "2026-09-30",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "329路",
+      "url": "https://changzhou.8684.com.cn/x_3aa923fa",
+      "pageUpdated": "2025-11-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "219路",
+      "url": "https://changzhou.8684.com.cn/x_819fc039",
+      "pageUpdated": "2026-03-23",
+      "parsedDirections": 2,
+      "markedCalls": 1
+    },
+    {
+      "label": "289路",
+      "url": "https://changzhou.8684.com.cn/x_89012282",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "509路",
+      "url": "https://changzhou.8684.com.cn/x_7b7778b3",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "52A路",
+      "url": "https://changzhou.8684.com.cn/x_ccb9e084",
+      "pageUpdated": "2026-01-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "72A路",
+      "url": "https://changzhou.8684.com.cn/x_7dd6c87e",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "74A路",
+      "url": "https://changzhou.8684.com.cn/x_ee90bc4c",
+      "pageUpdated": "2026-05-21",
+      "parsedDirections": 2,
+      "markedCalls": 1
+    },
+    {
+      "label": "318A路",
+      "url": "https://changzhou.8684.com.cn/x_0cbc5bb9",
+      "pageUpdated": "2026-10-26",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "15路区间",
+      "url": "https://changzhou.8684.com.cn/x_e648e836",
+      "pageUpdated": "2026-05-22",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "62路区间",
+      "url": "https://changzhou.8684.com.cn/x_48b5ae31",
+      "pageUpdated": "2026-10-10",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "326路区间",
+      "url": "https://changzhou.8684.com.cn/x_9566be4c",
+      "pageUpdated": "2026-09-16",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "223路区间",
+      "url": "https://changzhou.8684.com.cn/x_955d5631",
+      "pageUpdated": "2026-05-18",
+      "parsedDirections": 2,
+      "markedCalls": 0
+    },
+    {
+      "label": "503路",
+      "url": "https://changzhou.8684.com.cn/x_23ba0c29",
+      "pageUpdated": "2026-10-28",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "308路",
+      "url": "https://changzhou.8684.com.cn/x_1fdd5f55",
+      "pageUpdated": "2026-11-12",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "3511路",
+      "url": "https://changzhou.8684.com.cn/x_fc41f291",
+      "pageUpdated": "2026-10-28",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    },
+    {
+      "label": "328路",
+      "url": "https://changzhou.8684.com.cn/x_35b1e697",
+      "pageUpdated": "2025-07-16",
+      "parsedDirections": 2,
+      "markedCalls": 2
+    }
+  ],
+  "sources": [
+    {
+      "id": "amap-js",
+      "title": "高德 JS API 2.0 公交线路与站点查询",
+      "url": "https://lbs.amap.com/api/javascript-api-v2/guide/services/bus",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "amap-driving",
+      "title": "高德 JS API 2.0 路径规划",
+      "url": "https://lbs.amap.com/api/javascript-api-v2/guide/services/driving",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "czgj-index",
+      "title": "常州公交集团企业公告",
+      "url": "https://news.czgj.cn/html/node59881.html",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "march-city",
+      "title": "常州市22条公交线路“入驻”BRT站台",
+      "url": "https://www.changzhou.gov.cn/ns_news/408177388375863",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "id": "ring",
+      "title": "常州史志：全省第一条快速公交线",
+      "url": "https://fzg.changzhou.gov.cn/html/fzg/2021/DJBKQLKA_0730/34023.html",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "h34",
+      "title": "常州公交：新辟H3路、H4路武进区环线",
+      "url": "https://news.czgj.cn/html/article1050061.html",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "operator-review",
+      "title": "用户在首版编码对话中的核对与范围决定",
+      "url": "codex://threads/01a24fe7-6f5b-72a2-ad41-69f126b829bc",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "b2-arrival",
+      "title": "用户提供：B2往天宁教育小镇停车方向",
+      "url": "evidence/B2-到达天宁教育小镇.jpg",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "b2-departure",
+      "title": "用户提供：B2往西林公园公交枢纽停车方向",
+      "url": "evidence/B2-发往西林公园.jpg",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "catalog",
+      "title": "8684 常州公交线路及站台查询",
+      "url": "https://changzhou.8684.com.cn/",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "historical",
+      "title": "常州快速公交历史线路及站点",
+      "url": "https://zh.wikipedia.org/wiki/常州快速公交",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "short",
+      "title": "B1区间三种交路的运营资料",
+      "url": "https://baike.baidu.com/item/常州快速公交/4043474",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "short-official",
+      "title": "常州交通运输局答复：施工期间B1区间、西新桥换乘",
+      "url": "https://jtj.changzhou.gov.cn/content/suitable/letter_show?id=14309",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "short-metro",
+      "title": "B1区间沿途车站、河景花园换乘",
+      "url": "https://baike.baidu.com/item/常州公交B1路区间/65013784",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "seasonal",
+      "title": "常州市交通运输局：2026年清明节前休息日祭扫专线",
+      "url": "https://jtj.changzhou.gov.cn/html/jtj/2026/EIKAKPCA_0303/221047.html",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "notice-mirror17",
+      "title": "武进区政府转载3月17日调整",
+      "url": "https://www.wj.gov.cn/html/czwj/2026/COCJQENC_0316/78885.html",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "notice-mirror20",
+      "title": "武进区政府转载3月20日调整",
+      "url": "https://www.wj.gov.cn/html/czwj/2026/JOIIPPBH_0316/78884.html",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "68-official",
+      "title": "常州公交68路优化调整：工业学院、兰陵路滆湖路BRT停靠",
+      "url": "https://news.czgj.cn/html/article1078947.html",
+      "checkedAt": "2026-12-07",
+      "effectiveFrom": "2023-08-30"
+    },
+    {
+      "id": "czgj-1085919",
+      "title": "关于临时调整公交304路、305路、308路、前黄区域云公交的通告",
+      "url": "https://news.czgj.cn/html/article1085919.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-10",
+      "effectiveFrom": "2026-11-11"
+    },
+    {
+      "id": "czgj-1085894",
+      "title": "关于临时调整公交B1路、B11路、B15路、14路、20路、312路停靠站点的通告",
+      "url": "https://news.czgj.cn/html/article1085894.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-06",
+      "effectiveFrom": "2026-11-10"
+    },
+    {
+      "id": "czgj-1085855",
+      "title": "关于恢复公交205路的通告",
+      "url": "https://news.czgj.cn/html/article1085855.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-11-02",
+      "effectiveFrom": "2026-11-02"
+    },
+    {
+      "id": "czgj-1085773",
+      "title": "关于临时调整公交503路的通告",
+      "url": "https://news.czgj.cn/html/article1085773.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-10-14",
+      "effectiveFrom": "2026-10-14"
+    },
+    {
+      "id": "czgj-1085640",
+      "title": "关于临时调整公交268路的通告",
+      "url": "https://news.czgj.cn/html/article1085640.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-09-07",
+      "effectiveFrom": "2026-09-10"
+    },
+    {
+      "id": "czgj-1085561",
+      "title": "关于恢复公交18路、91路的通告",
+      "url": "https://news.czgj.cn/html/article1085561.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-08-24",
+      "effectiveFrom": "2026-08-26"
+    },
+    {
+      "id": "czgj-1085436",
+      "title": "关于优化调整公交3511路的通告",
+      "url": "https://news.czgj.cn/html/article1085436.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-08-03",
+      "effectiveFrom": "2026-08-10"
+    },
+    {
+      "id": "czgj-1085087",
+      "title": "关于优化调整公交18路、91路、W4路的通告",
+      "url": "https://news.czgj.cn/html/article1085087.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-06-03",
+      "effectiveFrom": "2026-06-06"
+    },
+    {
+      "id": "czgj-1084695",
+      "title": "关于常州公交14路等8条线路停靠BRT站台的通告",
+      "url": "https://news.czgj.cn/html/article1084695.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-03-10",
+      "effectiveFrom": "2026-03-20"
+    },
+    {
+      "id": "czgj-1084694",
+      "title": "关于常州公交12路等7条线路停靠BRT站台的通告",
+      "url": "https://news.czgj.cn/html/article1084694.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-03-10",
+      "effectiveFrom": "2026-03-24"
+    },
+    {
+      "id": "czgj-1084693",
+      "title": "关于常州公交2路等7条线路停靠BRT站台的通告",
+      "url": "https://news.czgj.cn/html/article1084693.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-03-10",
+      "effectiveFrom": "2026-03-17"
+    },
+    {
+      "id": "czgj-1084346",
+      "title": "关于临时调整公交B2路的通告",
+      "url": "https://news.czgj.cn/html/article1084346.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2025-12-17",
+      "effectiveFrom": "2025-12-18"
+    },
+    {
+      "id": "czgj-1084165",
+      "title": "关于公交72路、72A路、271路、302路、320路、503路停靠BRT站台的通告",
+      "url": "https://news.czgj.cn/html/article1084165.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2025-11-05",
+      "effectiveFrom": "2025-11-11"
+    },
+    {
+      "id": "czgj-1083266",
+      "title": "关于优化调整公交74路、74A路、271路及临时停运74B路的通告",
+      "url": "https://news.czgj.cn/html/article1083266.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2025-06-23",
+      "effectiveFrom": "2025-07-01"
+    },
+    {
+      "id": "czgj-1083183",
+      "title": "关于优化调整公交18路、36路、48路及公交11路停靠BRT站台的通告",
+      "url": "https://news.czgj.cn/html/article1083183.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2025-06-05",
+      "effectiveFrom": "2025-06-13"
+    },
+    {
+      "id": "czgj-1083140",
+      "title": "关于公交312路停靠BRT站台的通告",
+      "url": "https://news.czgj.cn/html/article1083140.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2025-05-28"
+    },
+    {
+      "id": "czgj-1082966",
+      "title": "关于优化调整公交75路、94路、312路、517路、518路、536路及临时停运283路的通告",
+      "url": "https://news.czgj.cn/html/article1082966.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2025-04-23"
+    },
+    {
+      "id": "czgj-1081824",
+      "title": "关于轨道交通五号线施工相关公交线路临时调整的通告",
+      "url": "https://news.czgj.cn/html/article1081824.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2024-10-18",
+      "effectiveFrom": "2024-10-26"
+    },
+    {
+      "id": "czgj-1085629",
+      "title": "邹区西区域云公交及临时停运329路、330路",
+      "url": "https://news.czgj.cn/html/article1085629.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-09-03",
+      "effectiveFrom": "2026-09-08"
+    },
+    {
+      "id": "czgj-1084593",
+      "title": "关于优化调整公交Y1路的通告",
+      "url": "https://news.czgj.cn/html/article1084593.html",
+      "checkedAt": "2026-12-07",
+      "publishedAt": "2026-02-09",
+      "effectiveFrom": "2026-02-12"
+    },
+    {
+      "id": "old-y1",
+      "title": "常州公交Y1路历次调整及原专用站记录",
+      "url": "https://baike.baidu.com/item/常州公交Y1路游1/19240765",
+      "checkedAt": "2026-12-07"
+    }
+  ]
+}

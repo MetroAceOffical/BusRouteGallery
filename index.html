@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>常州快速公交 · 公交线路画廊</title>
+  <script src="prototype/reference/brand/showcase-theme.js"></script>
+  <link rel="stylesheet" href="prototype/reference/atlas.css">
+  <link rel="stylesheet" href="prototype/reference/live.css">
+  <link rel="stylesheet" href="prototype/reference/map-markers.css">
+  <link rel="stylesheet" href="prototype/reference/interaction.css">
+  <link rel="stylesheet" href="prototype/reference/site-header.css">
+  <link rel="stylesheet" href="prototype/reference/workspace.css">
+  <link rel="stylesheet" href="prototype/prototype.css">
+  <link rel="stylesheet" href="gallery/gallery.css">
+</head>
+<body class="ui-motion">
+  <header class="topbar atlas-site-header">
+    <a class="brand" href="./" aria-label="公交线路画廊首页">
+      <img class="brand-mark" src="prototype/reference/brand/metroace-avatar.jpg" alt="" width="36" height="36">
+      <span class="brand-name">MetroAce<small>公交线路画廊</small></span>
+    </a>
+    <div class="top-actions">
+      <nav aria-label="工具目录"><details class="tool-menu"><summary>工具目录</summary><div class="tool-menu-list"><a href="prototype/">交互小样</a><a href="https://metroace.cn/">MetroAce 公交工具</a></div></details></nav>
+      <button id="theme-toggle" type="button" aria-label="切换主题">
+        <svg class="theme-sun ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>
+        <svg class="theme-moon ui-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.5 14.3A8.8 8.8 0 0 1 9.7 3.5a8.9 8.9 0 1 0 10.8 10.8Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="page gallery-page" id="mapPage">
+    <section class="intro" aria-labelledby="pageTitle">
+      <div><h1 id="pageTitle">常州快速公交</h1><p>从横贯城区的骨干线路，看到各个片区如何接入同一张公交网。</p></div>
+    </section>
+
+    <div class="workspace" id="splitWorkspace">
+      <section class="mapcard" aria-label="常州快速公交地图">
+        <header class="maphead toolbar" id="searchToolbar">
+          <form id="searchForm" role="search">
+            <span class="city">常州</span>
+            <input id="q" type="search" aria-label="搜站名或线路号" placeholder="搜站名或线路号" autocomplete="off">
+            <button class="btn primary" type="submit">搜索</button>
+          </form>
+          <div class="map-actions" role="group" aria-label="地图导航">
+            <button type="button" class="btn map-layer-toggle" id="showStops" aria-controls="stationLayer" aria-label="显示站点" aria-pressed="true">站点</button>
+            <button type="button" class="btn map-layer-toggle" id="showNames" aria-controls="stationLayer" aria-label="显示站名" aria-pressed="true">站名</button>
+            <button type="button" class="btn" id="navBack" aria-label="上一步" disabled>上一步</button>
+            <button type="button" class="btn" id="navReset" aria-label="返回全网">返回全网</button>
+            <button type="button" class="btn" id="detailToggle" aria-controls="detailPanel" hidden>收起详情</button>
+          </div>
+        </header>
+        <div class="mapstage" id="mapStage">
+          <button type="button" class="btn map-fullscreen" id="fullscreenToggle" aria-controls="mapPage" aria-pressed="false">
+            <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg><span id="fullscreenLabel" class="sr">全屏</span>
+          </button>
+          <div id="liveMap" aria-label="常州快速公交地图"></div>
+          <div id="stationLayer" aria-label="地图站台"></div>
+          <p id="mapMessage" class="map-feedback" role="status">正在加载高德地图…</p>
+          <div class="zoom" role="group" aria-label="地图视野">
+            <button type="button" id="zoomOut" aria-label="缩小地图">−</button>
+            <button type="button" id="zoomIn" aria-label="放大地图">＋</button>
+            <button type="button" id="resetZoom" aria-label="全图">全图</button>
+          </div>
+        </div>
+        <footer class="mapfoot">
+          <div class="legend"><span><i class="bullet"></i>公交站</span><span><i class="one-symbol"></i>单向停靠</span><span><i class="transfer-symbol"></i>公交换乘</span><span><i class="bullet metro-station"></i>地铁换乘</span><span><i class="detour-key"></i>临时绕行</span></div>
+          <small class="small" id="dataEdition"></small>
+        </footer>
+      </section>
+
+      <div id="panelGrip" class="split-grip" role="separator" tabindex="0" aria-label="调整地图与详情比例" aria-controls="detailPanel" title="拖动调整详情区，双击恢复"></div>
+      <aside class="panel" id="detailPanel" aria-label="地图详情">
+        <header class="paneltop"><span>常州 BRT</span><b id="panelMode">线网总览</b></header>
+        <div class="panelbody" id="panel"><p>正在读取线网…</p></div>
+      </aside>
+    </div>
+    <div class="sr" id="status" role="status"></div>
+  </main>
+  <script type="module" src="gallery/gallery.mjs"></script>
+</body>
+</html>
