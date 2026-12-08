@@ -5,12 +5,13 @@ import {badgeMarkup} from '../prototype/reference/metro-transfers.mjs';
 import {createTrail} from '../prototype/reference/navigation.mjs';
 import {esc} from '../prototype/reference/model.mjs';
 import {initSplitLayout} from '../prototype/reference/split-layout.mjs';
-import {readNetwork} from './network.mjs';
+import {readNetwork} from './network.mjs?v=20261208-4';
 import {stationMarkup, stationParts} from './station-name.mjs';
-import {stationSign} from './station-sign.mjs';
-import {routeColor, loadAMap, mountMap} from './map.mjs';
+import {stationSign} from './station-sign.mjs?v=20261208-2';
+import {routeColor, loadAMap, mountMap} from './map.mjs?v=20261208-4';
 
 const byId = id => document.getElementById(id);
+const signCallOf = button => button.closest('.lineEntry')?.dataset.signCall;
 const panel = byId('panel');
 const mapMessage = byId('mapMessage');
 const home = {view: 'home'};
@@ -61,17 +62,19 @@ function catalogCards(routes) {
   }).join('') + '</div>';
 }
 function brtBadge(station) {
-  return station.kind === 'brt' ? '<span class="brt-badge" aria-label="快速公交专用站台">BRT</span>' : '';
+  return station.kind === 'brt' && !station.memberIds ? '<span class="brt-badge" aria-label="快速公交专用站台">BRT</span>' : '';
 }
+const groupLabel = stop => stop.display === 'roadside' ? '路边首末站' : '场站';
 function platformCards(stops) {
   return '<div class="catalog-list">' + stops.map(stop => {
     const rail = network.rail.has(stop.id);
-    const heading = rail ? '地铁' : network.platformBearing(stop);
+    const heading = rail ? '地铁' : stop.memberIds ? groupLabel(stop) : network.platformBearing(stop);
     const lines = rail
       ? stop.lineIds.map(id => '<span>' + esc(network.railLines.get(id).name) + '</span>').join('')
       : network.platformCalls(stop.id).map(({direction, boardable}) =>
         '<span class="candidate-line"><b style="--route-color:' + routeColor(direction.route) + '">' +
-        esc(direction.route.name) + '</b>' + stationMarkup(direction.end_stop, '开往 ') +
+        esc(direction.route.name) + '</b>' +
+        (stop.memberIds && !boardable ? stationMarkup(direction.start_stop, '来自 ') : stationMarkup(direction.end_stop, '开往 ')) +
         (boardable ? '' : '<small>终到下客</small>') + '</span>').join('');
     const aliases = stop.aliases?.length ? '<small>亦称 ' + esc(stop.aliases.join('、')) + '</small>' : '';
     return '<button type="button" class="rCard station-result" data-candidate="' + esc(stop.id) +
@@ -102,10 +105,11 @@ function sequenceOptions(selected, station) {
     stationMarkup, stationParts,
   };
 }
-function signEntry(direction, {station, index, boardable, expanded} = {}) {
+function signEntry(direction, {station, index, boardable, expanded, label = ''} = {}) {
   const sign = stationSign(direction, signData, {station, index, expanded});
   const line = station ? {...direction, boardable, boardIndex: index} : direction;
-  return '<div class="lineEntry" style="--c:' + routeColor(direction.route) + '">' + sign +
+  const call = station ? ' data-sign-call="' + esc(index) + '"' : '';
+  return '<div class="lineEntry" style="--c:' + routeColor(direction.route) + '"' + call + '>' + label + sign +
     (expanded ? sequence(line, null, sequenceOptions(direction, station)) : '') + '</div>';
 }
 function annotateSequence(direction) {
@@ -123,12 +127,14 @@ function annotateSequence(direction) {
 function renderSequencePanel(markup, selected) {
   const focus = document.activeElement;
   const focusKey = panel.contains(focus) && ['signRoute', 'stopIndex', 'action'].find(key => focus.dataset[key] != null);
+  const focusedCall = focusKey === 'signRoute' ? signCallOf(focus) : undefined;
   const scroll = panel.scrollTop;
   panel.innerHTML = markup;
   fitSequence(panel);
   if (selected) annotateSequence(selected);
   panel.scrollTop = scroll;
-  if (focusKey) [...panel.querySelectorAll('button')].find(button => button.dataset[focusKey] === focus.dataset[focusKey])
+  if (focusKey) [...panel.querySelectorAll('button')].find(button => button.dataset[focusKey] === focus.dataset[focusKey] &&
+    (focusKey !== 'signRoute' || signCallOf(button) === focusedCall))
     ?.focus({preventScroll: true});
 }
 function renderDirectionDetail(selected) {
@@ -137,6 +143,21 @@ function renderDirectionDetail(selected) {
     signEntry(selected, {expanded: true}), selected);
 }
 
+function stationAdjustment(direction, index) {
+  const {name, subtitle} = stationParts(direction.end_stop);
+  return '<p class="sourcehint route-adjustment"><span class="adjustment-name">' +
+    esc(direction.route.name + '往' + name) + (subtitle ? '<span class="gallery-subname">' + esc(subtitle) + '</span>' : '') +
+    '</span> · ' + esc(direction.adjustments.get(index)) + '</p>';
+}
+function facilityCallLabel(station, {stop, direction, index, boardable}) {
+  const {name, subtitle} = stationParts(stop.name);
+  const position = name === stationParts(station.name).name ? subtitle : [name, subtitle].filter(Boolean).join(' · ');
+  const kind = stop.kind === 'brt' ? 'BRT 专用站台' : '常规站台';
+  const role = index === direction.via_stops.length - 1 ? '终到下客'
+    : index === 0 ? '发车' : boardable ? '经停上客' : '仅下客';
+  return '<div class="facility-call"><strong>' + role + '</strong><span>' +
+    esc([kind, position, stop.travelBearing].filter(Boolean).join(' · ')) + '</span></div>';
+}
 function renderStationDetail(station, selected) {
   mode('站台详情');
   const calls = network.platformCalls(station.id);
@@ -146,18 +167,26 @@ function renderStationDetail(station, selected) {
     ? '<h3 class="station-section">地铁换乘</h3><div class="transfer-list">' + metroButtons(station) + '</div>' : '';
   const sameName = network.search(station.name).exactStops.some(stop => stop.id !== station.id);
   const other = sameName ? '<button type="button" class="chip" data-action="sameStation">查看同名站台</button>' : '';
-  const changes = calls.filter(({direction, index}) => direction.adjustments.has(index));
-  const note = changes.length ? '<p class="sourcehint route-adjustment">' + changes.map(({direction, index}) =>
-    stationMarkup(direction.end_stop, direction.route.name + '往') + ' · ' + esc(direction.adjustments.get(index))).join('<br>') + '</p>' : '';
-  const bearing = network.platformBearing(station);
+  const note = calls.filter(({direction, index}) => direction.adjustments.has(index))
+    .map(({direction, index}) => stationAdjustment(direction, index)).join('');
+  const boarding = network.linkedBoardingEntry(station.id);
+  const boardingLink = boarding ? '<button type="button" class="chip" data-pick-station="' + esc(boarding.id) +
+    '">查看回车场换乘</button>' : '';
+  const bearing = boarding ? '终到下客' : network.platformBearing(station);
   const count = new Set(calls.map(({direction}) => direction.routeId)).size;
-  renderSequencePanel('<div class="eyeline">站台</div><div class="station-header"><h2 class="station-heading">' +
+  renderSequencePanel('<div class="eyeline">' + (station.memberIds ? groupLabel(station) : '站台') +
+    '</div><div class="station-header"><h2 class="station-heading">' +
     stationMarkup(station.name) + brtBadge(station) + '</h2><div class="station-meta">' +
     (bearing ? '<strong>' + esc(bearing) + '</strong>' : '') + '<span>' + count + ' 条线路</span></div></div>' +
     (!station.location ? '<p class="sourcehint">站位待核</p>' : '') + aliases + note + rail +
-    '<div class="station-sign-heading"><h3 class="station-section">经停站牌</h3>' + other + '</div>' +
-    '<div class="station-signs">' + calls.map(({direction, boardable, index}) =>
-      signEntry(direction, {station, index, boardable, expanded: direction === selected})).join('') + '</div>', selected);
+    '<div class="station-sign-heading"><h3 class="station-section">' + (boarding ? '到达站牌' : '经停站牌') + '</h3>' +
+    (boardingLink || other) + '</div>' +
+    '<div class="station-signs">' + calls.map(call => {
+      const {direction, boardable, index, stop} = call;
+      return signEntry(direction, {station: stop, index, boardable,
+        expanded: direction === selected && index === state.signCall,
+        label: station.memberIds ? facilityCallLabel(station, call) : ''});
+    }).join('') + '</div>', selected);
 }
 
 function renderDetail() {
@@ -179,7 +208,7 @@ function renderDetail() {
       ' 地铁 ' + esc(lines) + '</p><button type="button" class="btn" data-action="locateMetro">在地图上定位</button>' +
       ' <button type="button" class="btn" data-back>返回上一步</button>';
   } else {
-    const station = network.platforms.get(state.station);
+    const station = network.stationEntry(state.station);
     const selected = network.directions.get(state.focus);
     if (station) renderStationDetail(station, selected);
     else renderDirectionDetail(selected);
@@ -192,7 +221,24 @@ function candidateStops() {
 function paint() {
   renderDetail();
   map?.setSelection(state.focus, state.station, state.located, state.stopIndex, candidateStops().map(stop => stop.id));
+  syncBubble();
   byId('navBack').disabled = !trail.length;
+}
+function syncBubble() {
+  const stop = state.bubble && network.directions.get(state.focus)?.via_stops[state.stopIndex];
+  map?.setBubble(stop);
+}
+function revealMap() {
+  if (document.documentElement.classList.contains('split-stacked')) {
+    byId('mapStage').scrollIntoView({block: 'center', behavior: 'instant'});
+  }
+}
+function closeBubble() {
+  if (!state.bubble) return;
+  const restoreFocus = document.activeElement.closest('.gallery-bubble');
+  state = {...state, bubble: false};
+  syncBubble();
+  if (restoreFocus) panel.querySelector('[data-stop-index="' + state.stopIndex + '"]')?.focus({preventScroll: true});
 }
 function show(next, text, mapAction, resetScroll = true) {
   trail.push({state, mapCamera: map?.camera(), scroll: panel.scrollTop});
@@ -216,22 +262,37 @@ function back() {
   else if (previous.mapCamera) map?.restore(previous.mapCamera);
   else if (state.located) map?.locate(platform(state.located));
   else map?.fit(state.focus);
+  if (state.bubble) revealMap();
 }
 
-function showDirection(id, retainStation = false) {
+function showDirection(id, retainStation = false, signCall) {
   const selected = network.directions.get(id);
   const station = retainStation ? state.station : undefined;
-  if (id === state.focus && station === state.station) return;
-  show({view: 'detail', focus: id, station}, selected.route.name + ' · 开往' + selected.end_stop, () => map?.fit(id), !retainStation);
+  if (station && signCall == null) signCall = network.platformCalls(station).find(call => call.direction.id === id)?.index;
+  if (id === state.focus && station === state.station && signCall === state.signCall) return;
+  show({view: 'detail', focus: id, station, signCall}, selected.route.name + ' · 开往' + selected.end_stop, () => map?.fit(id), !retainStation);
 }
-function showStation(id) {
+function showStation(id, keepView = false) {
   const stop = platform(id);
-  if (state.station === id && !state.focus) {
-    map?.locate(stop);
+  const entry = network.stationEntry(id) || stop;
+  const locate = () => {
+    if (keepView) return;
+    if (entry.display === 'roadside') map?.fitCandidates(entry.memberIds.map(platform));
+    else if (entry.area) map?.fitCandidates(entry.area.border.map(location => ({location})));
+    else map?.locate(stop);
+  };
+  if (state.station === entry.id && state.located === id && !state.focus) {
+    locate();
     return;
   }
   const description = stop.location ? '已定位 · ' + stop.name : stop.name + ' · 站位待核';
-  show({view: network.rail.has(id) ? 'metro' : 'detail', station: id, located: id}, description, () => map?.locate(stop));
+  show({view: network.rail.has(id) ? 'metro' : 'detail', station: entry.id, located: id}, description, locate);
+}
+function stationFromMapDetail(id) {
+  showStation(id, true);
+  if (document.documentElement.classList.contains('split-stacked')) {
+    byId('detailPanel').scrollIntoView({block: 'start', behavior: 'instant'});
+  }
 }
 function showChoices(name, choices) {
   show({view: 'results', term: name, buses: [], stops: choices.filter(s => s.kind !== 'rail'),
@@ -266,13 +327,15 @@ panel.addEventListener('click', event => {
   if (pickStation || metroLine) return showStation(pickStation || metroLine);
   if (button.hasAttribute('data-back')) return back();
   if (signRoute) {
-    if (signRoute !== state.focus) return showDirection(signRoute, true);
+    const call = signCallOf(button);
+    const index = call == null ? undefined : Number(call);
+    if (signRoute !== state.focus || index !== state.signCall) return showDirection(signRoute, true, index);
     const stop = platform(state.station);
     return show({view: 'detail', station: stop.id, located: stop.id}, '已收起线路详情', () => map?.locate(stop), false);
   }
   if (action === 'sequenceLayout') return toggleSequence(panel);
   if (action === 'sameStation') {
-    const selected = platform(state.station);
+    const selected = network.stationEntry(state.station);
     return showChoices(selected.name, network.search(selected.name).exactStops);
   }
   if (action === 'locateMetro') return map?.locate(platform(state.station));
@@ -280,13 +343,14 @@ panel.addEventListener('click', event => {
     const directions = network.directions.get(state.focus).route.directionIds;
     if (directions.length < 2) return;
     const next = directions[(directions.indexOf(state.focus) + 1) % directions.length];
-    const servesCurrent = network.byPlatform.get(state.station)?.some(call => call.direction.id === next);
+    const servesCurrent = network.platformCalls(state.station).some(call => call.direction.id === next);
     return showDirection(next, servesCurrent);
   }
   if (stopIndex != null) {
     const stop = network.directions.get(state.focus).via_stops[Number(stopIndex)];
-    show({...state, located: stop.id, stopIndex: Number(stopIndex)},
+    show({...state, located: stop.id, stopIndex: Number(stopIndex), bubble: Boolean(stop.location)},
       '已定位 · ' + stop.name, () => map?.locate(stop), false);
+    if (stop.location && map) revealMap();
   }
 });
 
@@ -298,7 +362,10 @@ byId('navReset').addEventListener('click', () => {
 });
 byId('zoomIn').addEventListener('click', () => map?.zoom(1));
 byId('zoomOut').addEventListener('click', () => map?.zoom(-1));
-byId('resetZoom').addEventListener('click', () => map?.fit());
+byId('resetZoom').addEventListener('click', () => { closeBubble(); map?.fit(); });
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && state.bubble && !event.defaultPrevented) closeBubble();
+});
 
 for (const [id, key, glyph, title] of [
   ['showStops', 'stops', 'bus', '站点'], ['showNames', 'names', 'lineLabels', '站名'],
@@ -362,9 +429,11 @@ async function start() {
         if (state === home) announce('常州全网已加载，共 ' + network.data.routes.length + ' 条线路');
       },
       failed: mapFailed, route: showDirection, station: showStation, choices: showChoices,
+      facility: stationFromMapDetail, bubbleStation: stationFromMapDetail, closeBubble,
     });
     map.setVisibility(visibility);
     map.setSelection(state.focus, state.station, state.located, state.stopIndex, candidateStops().map(stop => stop.id));
+    syncBubble();
   } catch (error) {
     console.error('常州地图初始化失败', error);
     mapFailed();

@@ -1,6 +1,8 @@
 import {layoutLabels} from '../prototype/reference/label-layout.mjs';
 import {esc, point} from '../prototype/reference/model.mjs';
 import {stationParts} from './station-name.mjs';
+import {mountStationBubble} from './station-bubble.mjs';
+import {facilityAreaZoom, mountFacilities} from './facility-map.mjs?v=20261208-4';
 import {amapKey, amapSecurityCode} from './map-config.mjs';
 
 const palettes = {
@@ -72,6 +74,17 @@ export function mountMap(A, container, stationLayer, network, handlers) {
     mapStyle: mapStyle(),
     showIndoorMap: false,
   });
+  function project(location) {
+    const pixel = map.lngLatToContainer([...location]);
+    return pixel && [pixel.x ?? pixel.getX?.(), pixel.y ?? pixel.getY?.()];
+  }
+  const bubble = mountStationBubble(container.parentElement, project, {
+    station: handlers.bubbleStation, close: handlers.closeBubble,
+  });
+  const facilities = mountFacilities(A, map, network, project, handlers.facility);
+  const pins = document.createElement('div');
+  pins.className = 'gallery-map-pins';
+  stationLayer.replaceChildren(facilities.element, pins);
   const overlays = new Map();
   const allPaths = [];
   for (const direction of network.directions.values()) {
@@ -90,7 +103,7 @@ export function mountMap(A, container, stationLayer, network, handlers) {
   map.add(allPaths);
 
   const spots = [
-    ...[...network.platforms.values()].filter(platform => platform.location),
+    ...[...network.stationEntries.values()].filter(platform => platform.location && platform.display !== 'roadside'),
     ...[...network.rail.values()].map(stop => ({...stop, kind: 'rail'})),
   ];
   const context = document.createElement('canvas').getContext('2d');
@@ -100,22 +113,19 @@ export function mountMap(A, container, stationLayer, network, handlers) {
     context.font = font + ' ' + textFont;
     return Math.ceil(context.measureText(text).width);
   };
-  const arrow = centre => '<g class="symbol-arrow" style="--arrow-center:' + centre + 'px">' +
+  const arrow = centre => '<g class="symbol-arrow">' +
     '<path d="M4 ' + (centre + 2) + ' 9 ' + (centre - 2) + ' 14 ' + (centre + 2) + '"/></g>';
-  const ring = (y, radius, outline) => {
-    const geometry = ' cx="9" cy="' + y + '" r="' + radius + '"/>';
-    return (outline ? '<circle class="symbol-halo symbol-ring"' + geometry : '') +
-      '<circle class="symbol-ring"' + geometry;
-  };
+  const ring = '<circle class="symbol-ring" cx="9" cy="9" r="4.2"/>';
   const symbol = {
-    ring: outline => ring(9, 4.2, outline),
-    arrow: () => arrow(9),
-    mixed: outline => arrow(4.5) + ring(13, 3.8, outline),
+    ring,
+    arrow: arrow(9),
+    mixed: ring + arrow(-.5),
   };
-  let focused, located, occurrence, frame;
+  let focused, selectedStation, located, occurrence, frame, facilityFrame;
   let terminals = network.terminalIds;
   let activeDirections = new Set(), activeStops = new Set();
   let candidateIds = new Set(), candidateZoom;
+  let previewTimer, cameraTimer, previewEndsAt = 0;
   let previousFocus = '';
   let visibility = {stops: true, names: true};
   let ready = false;
@@ -149,10 +159,20 @@ export function mountMap(A, container, stationLayer, network, handlers) {
     if (stop.id === located) return 0;
     if (activeStops.has(stop.id)) return 1;
     if (stop.kind === 'rail') return 2;
-    if (stop.kind === 'brt' && stop.metroStopIds.length) return 3;
+    if (stop.area || (stop.kind === 'brt' && stop.metroStopIds.length)) return 3;
     if (stop.kind === 'brt') return 4;
     if (terminals.has(stop.id)) return 5;
     return stop.metroStopIds.length ? 6 : 7;
+  }
+
+  function redrawFacilities() {
+    if (!ready || facilityFrame) return;
+    facilityFrame = requestAnimationFrame(() => {
+      facilityFrame = 0;
+      facilities.draw({zoom: map.getZoom(), width: stationLayer.clientWidth, height: stationLayer.clientHeight,
+        visibility, selected: selectedStation, located, activeStops, dark: dark(),
+        dim: activeDirections.size > 0 || candidateIds.size > 0});
+    });
   }
 
   function repaintStops() {
@@ -161,7 +181,7 @@ export function mountMap(A, container, stationLayer, network, handlers) {
     const {clientWidth: width, clientHeight: height} = stationLayer;
     if (!width || !height) return;
     if (!visibility.stops && !visibility.names) {
-      stationLayer.replaceChildren();
+      pins.replaceChildren();
       stationLayer.classList.remove('camera-moving');
       return;
     }
@@ -170,14 +190,18 @@ export function mountMap(A, container, stationLayer, network, handlers) {
     const sw = point(bounds?.getSouthWest()), ne = point(bounds?.getNorthEast());
     const cells = new Map();
     const step = zoom >= 16 ? 11 : zoom >= 13.5 ? 16 : 21;
-    for (const s of spots) {
+    const entry = network.stationEntry(located);
+    const physicalStop = entry?.display !== 'roadside' && (occurrence != null || !network.stationEntries.has(located)) &&
+      network.platforms.get(located);
+    const visibleSpots = physicalStop?.location ? [...spots.filter(stop => stop.id !== physicalStop.id), physicalStop] : spots;
+    for (const s of visibleSpots) {
+      if (s.area && zoom >= facilityAreaZoom) continue;
       const rank = priority(s);
       if (rank > 4 && zoom < 13.5) continue;
       if (rank === 2 && zoom < 12.5) continue;
       const [lng, lat] = s.location;
       if (sw && ne && (lng < sw[0] || lng > ne[0] || lat < sw[1] || lat > ne[1])) continue;
-      const p = map.lngLatToContainer([...s.location]);
-      const x = p?.x ?? p?.getX?.(), y = p?.y ?? p?.getY?.();
+      const [x, y] = project(s.location) || [];
       if (!Number.isFinite(x) || !Number.isFinite(y)) continue;
       if (x < 12 || x > width - 12 || y < 12 || y > height - 22) continue;
       const key = Math.round(x / step) + ',' + Math.round(y / step);
@@ -199,14 +223,15 @@ export function mountMap(A, container, stationLayer, network, handlers) {
       const style = network.stationSymbol(stop.id, focused, activeDirections, stop.id === located ? occurrence : undefined);
       const description = rail ? '地铁站' : network.describeStation(stop, style.call);
       const pick = () => {
-        const targets = choices.filter(item => item.kind === stop.kind || zoom >= 16 || item.name === stop.name);
+        const nearby = choices.filter(item => item.kind === stop.kind || zoom >= 16 || item.name === stop.name);
+        const targets = [...new Set(nearby.map(item => network.stationEntry(item.id) || item))];
         if (targets.length === 1) handlers.station(stop.id);
         else handlers.choices(stop.name, targets);
       };
       const locatedStyle = rank === 0 ? ' located' : rank === 1 ? ' active' : '';
       const emphasis = locatedStyle + ((activeDirections.size || candidateIds.size) && rank > 1 ? ' muted' : '');
       const title = stop.name + ' · ' + description;
-      const lineColor = focused && style.call?.direction.id === focused && !style.transfer
+      const lineColor = style.shape === 'ring' && focused && style.call?.direction.id === focused && !style.transfer
         ? routeColor(style.call.direction.route) : '';
       if (visibility.stops) {
         const button = document.createElement('button');
@@ -220,20 +245,21 @@ export function mountMap(A, container, stationLayer, network, handlers) {
         if (!rail) {
           if (style.heading != null) button.style.setProperty('--bearing', style.heading.toFixed(2) + 'deg');
           button.innerHTML = '<svg class="gallery-symbol" viewBox="0 0 18 18" aria-hidden="true" focusable="false">' +
-            symbol[style.shape](!style.transfer) + '</svg>';
+            symbol[style.shape] + '</svg>';
         }
         button.title = title;
         const note = style.shape === 'mixed' ? ' · 含单向停靠线路' : style.shape === 'arrow' ? ' · 单向停靠' : '';
         button.setAttribute('aria-label', title + (style.transfer ? ' · 公交换乘' : '') + note);
         button.addEventListener('click', pick);
         fragment.append(button);
-        markers.push({x, y, radius: rank < 2 ? 10 : 6});
+        markers.push({x, y, radius: style.shape === 'mixed' ? 14 : rank < 2 ? 10 : 6});
       }
 
       const terminal = terminals.has(stop.id);
       const labelZoom = rank === 0 ? 0 : rank === 1 ? (terminal ? 10 : 11.5) : rank === 2 ? 12.5
         : rank === 3 ? 9 : rank === 4 ? 13 : 16;
-      if (!visibility.names || zoom < labelZoom || labels.length >= 130) continue;
+      if (!visibility.names || zoom < labelZoom || labels.length >= 130 ||
+        (physicalStop === stop && entry?.area && zoom >= facilityAreaZoom)) continue;
       const {name, subtitle} = stationParts(stop.name);
       const importantAtOverview = rank === 3 || terminal;
       if (zoom < 12 && rank > 0 && !importantAtOverview) continue;
@@ -243,7 +269,8 @@ export function mountMap(A, container, stationLayer, network, handlers) {
       const font = terminal ? '760 14px' : rank === 0 ? '800 12px' : '650 12px';
       labels.push({id: stop.id, x, y, main, subtitle, title, emphasis, terminal,
         width: Math.max(textWidth(main, font), textWidth(subtitle, '400 11px')) + 4,
-        height: (terminal ? 19 : 17) + (subtitle ? 14 : 0), gap: visibility.stops ? (rank < 2 ? 13 : 10) : 3,
+        height: (terminal ? 19 : 17) + (subtitle ? 14 : 0),
+        gap: visibility.stops ? (style.shape === 'mixed' ? 16 : rank < 2 ? 13 : 10) : 3,
         priority: rank});
     }
     const placed = layoutLabels({width, height, markers, labels});
@@ -266,12 +293,21 @@ export function mountMap(A, container, stationLayer, network, handlers) {
       el.addEventListener('click', () => handlers.station(label.id));
       fragment.append(el);
     }
-    stationLayer.replaceChildren(fragment);
+    pins.replaceChildren(fragment);
     stationLayer.classList.remove('camera-moving');
   }
 
   function redraw() {
     if (!frame) frame = requestAnimationFrame(repaintStops);
+    redrawFacilities();
+    bubble.redraw();
+  }
+  function afterPreview(action) {
+    clearTimeout(cameraTimer);
+    const remaining = previewEndsAt - performance.now();
+    // AMap can finish an in-progress hover animation after an immediate camera command.
+    if (remaining > 0) cameraTimer = setTimeout(action, remaining + 24);
+    else action();
   }
   function fit(directionId) {
     const direction = network.directions.get(directionId);
@@ -285,12 +321,16 @@ export function mountMap(A, container, stationLayer, network, handlers) {
         north = Math.max(north, lat);
       }
     }
-    map.setBounds(new A.Bounds([west, south], [east, north]), true, [36, 40, 34, 32]);
-    redraw();
+    afterPreview(() => {
+      map.setBounds(new A.Bounds([west, south], [east, north]), true, [36, 40, 34, 32]);
+      redraw();
+    });
   }
   function locate(p) {
-    if (p?.location) map.setZoomAndCenter(Math.max(16.4, map.getZoom()), [...p.location], true);
-    redraw();
+    afterPreview(() => {
+      if (p?.location) map.setZoomAndCenter(Math.max(16.4, map.getZoom()), [...p.location], true);
+      redraw();
+    });
   }
   function fitCandidates(stops) {
     const locations = stops.map(stop => stop.location).filter(Boolean);
@@ -301,26 +341,36 @@ export function mountMap(A, container, stationLayer, network, handlers) {
     const [zoom, center] = west === east && south === north ? [16.5, [west, south]]
       : map.getFitZoomAndCenterByBounds(new A.Bounds([west, south], [east, north]), [38, 38, 38, 38], 19);
     candidateZoom = zoom;
-    map.setZoomAndCenter(zoom, center, true);
-    redraw();
+    afterPreview(() => {
+      map.setZoomAndCenter(zoom, center, true);
+      redraw();
+    });
   }
   function previewCandidate(stop) {
-    if (stop?.location && candidateIds.has(stop.id)) {
+    clearTimeout(previewTimer);
+    if (!stop?.location || !candidateIds.has(stop.id)) return;
+    previewTimer = setTimeout(() => {
+      const duration = 320;
+      previewEndsAt = performance.now() + duration;
       map.setZoomAndCenter(Math.min(20, Math.max(17.5, (candidateZoom ?? map.getZoom()) + .65)),
-        [...stop.location], false, 320);
-    }
+        [...stop.location], false, duration);
+    }, 100);
   }
   function setSelection(directionId, stationId, platformId, stopIndex, candidates = []) {
+    clearTimeout(previewTimer);
+    clearTimeout(cameraTimer);
     focused = directionId;
+    selectedStation = stationId;
     located = platformId;
     occurrence = stopIndex;
     candidateIds = new Set(candidates);
     candidateZoom = undefined;
     const selected = directionId ? [directionId] :
-      (candidates.length ? candidates : [stationId]).flatMap(id => (network.byPlatform.get(id) || []).map(call => call.direction.id));
+      (candidates.length ? candidates : [stationId]).flatMap(id => network.platformCalls(id).map(call => call.direction.id));
     activeDirections = new Set(selected);
     activeStops = candidates.length ? candidateIds
-      : new Set([...activeDirections].flatMap(id => network.directions.get(id).platformIds));
+      : new Set([...activeDirections].flatMap(id => network.directions.get(id).platformIds)
+        .flatMap(id => [id, network.stationEntry(id)?.id || id]));
     const stops = network.directions.get(directionId)?.platformIds;
     terminals = stops ? new Set([stops[0], stops.at(-1)]) : network.terminalIds;
     styling();
@@ -329,6 +379,7 @@ export function mountMap(A, container, stationLayer, network, handlers) {
   function theme() {
     map.setMapStyle(mapStyle());
     styling(true);
+    redrawFacilities();
   }
 
   const abort = setTimeout(() => {
@@ -349,14 +400,18 @@ export function mountMap(A, container, stationLayer, network, handlers) {
     }
   });
   for (const event of ['zoomend', 'moveend', 'resize']) map.on(event, redraw);
+  for (const event of ['mapmove', 'zoomchange']) map.on(event, () => {
+    bubble.redraw();
+    redrawFacilities();
+  });
   for (const event of ['zoomstart', 'movestart']) map.on(event, () => stationLayer.classList.add('camera-moving'));
   styling(true);
   return {
-    setSelection, locate, fit, fitCandidates, previewCandidate, theme, redraw,
+    setSelection, locate, fit, fitCandidates, previewCandidate, theme, redraw, setBubble: bubble.set,
     setVisibility: next => { visibility = next; redraw(); },
     zoom: by => map.setZoom(Math.max(3, Math.min(20, Math.round(map.getZoom()) + by)), true),
     camera: () => ({zoom: map.getZoom(), center: point(map.getCenter())}),
-    restore: camera => { if (camera?.center) map.setZoomAndCenter(camera.zoom, camera.center, true); },
+    restore: camera => { if (camera?.center) afterPreview(() => map.setZoomAndCenter(camera.zoom, camera.center, true)); },
   };
 }
 

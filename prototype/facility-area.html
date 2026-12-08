@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>场站范围小样 · 公交线路画廊</title>
+  <link rel="stylesheet" href="reference/atlas.css">
+  <link rel="stylesheet" href="../gallery/gallery.css">
+  <style>
+    .intro { padding: 19px 0 6px; }
+    .workspace { grid-template-columns: minmax(0, 2fr) minmax(315px, 1fr); margin-bottom: 24px; }
+    .maphead { justify-content: flex-start; flex-wrap: wrap; }
+    .btn[aria-pressed="true"] { color: var(--ui-accent); border-color: var(--ui-accent); }
+    .mapstage { position: relative; height: min(68vh, 710px); min-height: 360px; }
+    #liveMap { position: absolute; inset: 0; }
+    .mapstage .zoom { position: absolute; right: 12px; }
+    .range-key { display: inline-block; width: 24px; height: 13px; border: 1px dashed #c7dbcf; background: #809b892a; }
+    .link-key { display: inline-block; width: 24px; height: 4px; border-inline: 4px solid #d2dfd9; border-radius: 4px; background: #a7bdb2; }
+    .area-label { display: block; border: 0; background: none; padding: 6px 8px; color: #e8f5ed; white-space: nowrap;
+      text-shadow: 0 1px 2px #111, 1px 0 2px #111, 0 0 7px #0e1c14; font-weight: 750; font-size: 14px; }
+    .area-label[aria-pressed="true"] { color: #b6f2cd; }
+    .area-label.is-link-label { transform: translateX(calc(50% + 5px)); }
+    .road-dot { display: grid; place-items: center; width: 24px; height: 24px; padding: 0; border: 0; color: #e8f5ed; background: none; }
+    .road-dot::after { content: ''; width: 12px; height: 12px; border: 2px solid currentColor; border-radius: 50%; background: #21332a; }
+    .road-dot[aria-pressed="true"] { color: #b6f2cd; }
+    .panelbody { max-height: calc(min(68vh, 710px) + 32px); overflow: auto; }
+    #panel h3 { margin: 14px 0 7px; font-size: 15px; }
+    .call-role { margin: 0 0 4px; color: var(--ui-muted); font-size: 12px; }
+    .call-role strong { color: var(--ui-text); margin-right: 8px; }
+    @media (max-width: 690px) {
+      .workspace { grid-template-columns: minmax(0, 1fr); }
+      .mapstage { height: 51vh; min-height: 320px; }
+      .panelbody { max-height: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="intro"><div><h1>场站范围小样</h1></div></header>
+    <div class="workspace">
+      <section class="mapcard" aria-label="场站地图">
+        <header class="maphead" id="examples" aria-label="查看示例场站">
+          <button class="btn" type="button" data-example="0" aria-pressed="true">常州北站</button>
+          <button class="btn" type="button" data-example="1" aria-pressed="false">龙虎塘公交枢纽</button>
+          <button class="btn" type="button" data-example="2" aria-pressed="false">公交二公司</button>
+        </header>
+        <div class="mapstage">
+          <div id="liveMap" aria-label="高德地图"></div>
+          <p id="mapMessage" class="map-feedback" role="status">正在加载地图…</p>
+          <div class="zoom">
+            <button type="button" id="zoomOut" aria-label="缩小地图">−</button>
+            <button type="button" id="zoomIn" aria-label="放大地图">＋</button>
+          </div>
+        </div>
+        <footer class="mapfoot"><div class="legend"><span><i class="range-key"></i>场站示意范围</span><span><i class="link-key"></i>同组路边站位</span></div></footer>
+      </section>
+      <aside class="panel" aria-label="场站详情">
+        <header class="paneltop"><span>常州 BRT</span><b>场站详情</b></header>
+        <div class="panelbody" id="panel"><p>点地图上的虚线区域，查看发车和终到下客信息。</p></div>
+      </aside>
+    </div>
+  </main>
+  <script type="module">
+    import {esc} from './reference/model.mjs';
+    import {loadAMap, routeColor} from '../gallery/map.mjs';
+    import {readNetwork} from '../gallery/network.mjs';
+    import {stationParts} from '../gallery/station-name.mjs';
+    import {stationSign} from '../gallery/station-sign.mjs';
+
+    // Approximate outlines traced from the two supplied examples and current route geometry.
+    const sites = [
+      {name: '常州北站', label: [119.95298, 31.85484], border: [
+        [119.95168, 31.85599], [119.95212, 31.85591], [119.95346, 31.85555],
+        [119.95473, 31.85523], [119.95393, 31.85357], [119.951, 31.85468],
+      ]},
+      {name: '龙虎塘公交枢纽', label: [119.9929, 31.84695], border: [
+        [119.99212, 31.84689], [119.9925, 31.84737], [119.99277, 31.84741],
+        [119.99357, 31.84731], [119.99327, 31.84672], [119.993, 31.84647], [119.99225, 31.84672],
+      ]},
+      {name: '公交二公司'},
+    ];
+    const areaAtZoom = 16.4;
+    const panel = document.querySelector('#panel');
+    const message = document.querySelector('#mapMessage');
+    const buttons = [...document.querySelectorAll('[data-example]')];
+    const dataPath = '../data/changzhou-brt/2026-12-07.3/';
+
+    try {
+      const [A, raw, schedules] = await Promise.all([
+        loadAMap(), fetch(dataPath + 'network.json').then(r => r.json()),
+        fetch(dataPath + 'station-signs.json').then(r => r.json()),
+      ]);
+      const network = readNetwork(raw);
+      const roadside = sites[2];
+      const roadStops = [...network.platforms.values()].filter(stop => stop.location && stop.kind === 'regular' &&
+        network.terminalIds.has(stop.id) && stationParts(stop.name).name === roadside.name)
+        .sort((a, b) => a.location[1] - b.location[1]);
+      const roadLocations = roadStops.map(stop => stop.location);
+      const [south, north] = [roadLocations[0], roadLocations.at(-1)];
+      const middleLatitude = (south[1] + north[1]) / 2;
+      const afterMiddle = roadLocations.findIndex(([, lat]) => lat >= middleLatitude);
+      const [before, after] = roadLocations.slice(afterMiddle - 1, afterMiddle + 1);
+      const fraction = (middleLatitude - before[1]) / (after[1] - before[1]);
+      roadside.label = [before[0] + (after[0] - before[0]) * fraction, middleLatitude];
+      const roadStation = {metroStopIds: [...new Set(roadStops.flatMap(stop => stop.metroStopIds))]};
+      const roadCalls = roadStops.flatMap(stop => network.byPlatform.get(stop.id))
+        .sort((a, b) => a.direction.route.name.localeCompare(b.direction.route.name, 'zh-CN', {numeric: true}));
+      const initialSite = new URL(location.href).searchParams.get('site') === 'roadside' ? roadside : sites[0];
+      const map = new A.Map('liveMap', {viewMode: '2D', resizeEnable: true, mapStyle: 'amap://styles/dark',
+        center: initialSite.label, zoom: 17.5, features: ['bg', 'road', 'building'], showIndoorMap: false});
+      let selected;
+      let visible;
+
+      function mapButton(text, position, action, className = 'area-label') {
+        const label = document.createElement('button');
+        label.type = 'button';
+        label.className = className;
+        label.textContent = text;
+        const marker = new A.Marker({position, anchor: 'center', content: label, bubble: false, zIndex: 100});
+        label.addEventListener('click', event => { event.stopPropagation(); action(); });
+        return {label, marker};
+      }
+
+      const outlines = sites.map(site => {
+        const station = site === roadside ? roadStation : [...network.stationEntries.values()].find(stop => stop.name === site.name);
+        const shape = site.border ? new A.Polygon({path: site.border, strokeStyle: 'dashed', strokeDasharray: [9, 6],
+          strokeColor: '#d3e5db', strokeOpacity: .86, strokeWeight: 2.5, fillColor: '#809b89', fillOpacity: .20,
+          zIndex: 80, bubble: false, cursor: 'pointer'}) : new A.Polyline({path: roadLocations, strokeColor: '#a7bdb2',
+          strokeWeight: 3, strokeOpacity: .94, lineCap: 'round', zIndex: 96, bubble: false, cursor: 'pointer'});
+        const calls = site === roadside ? roadCalls : network.platformCalls(station.id);
+        const openSite = () => open(site, station, calls);
+        const {label, marker} = mapButton(site.name, site.label, openSite);
+        const points = site === roadside ? roadStops : [station];
+        const dots = points.map(stop => {
+          const dot = mapButton('', stop.location, openSite, 'road-dot');
+          const directions = [...new Set((network.byPlatform.get(stop.id) || []).map(call => call.direction.route.name))];
+          const subtitle = stationParts(stop.name).subtitle;
+          dot.label.setAttribute('aria-label', [site.name, ...directions, subtitle].filter(Boolean).join(' '));
+          return dot;
+        });
+        shape.on('click', openSite);
+        return {site, station, calls, label, marker, shape, dots};
+      });
+
+      const routeIds = new Set(outlines.flatMap(item => item.calls.map(call => call.direction.routeId)));
+      map.add([...network.directions.values()].map(direction => new A.Polyline({
+        path: direction.path, strokeColor: routeColor(direction.route), lineJoin: 'round', lineCap: 'round',
+        strokeWeight: routeIds.has(direction.routeId) ? 4 : 2, strokeOpacity: routeIds.has(direction.routeId) ? .86 : .29,
+        showDir: routeIds.has(direction.routeId), zIndex: 90, bubble: true, clickable: false,
+      })));
+      map.add(outlines.flatMap(({marker, shape, dots}) => [shape, marker, ...dots.map(dot => dot.marker)]));
+
+      function redraw() {
+        const showArea = map.getZoom() >= areaAtZoom;
+        for (const {site, label, shape, marker, station, dots} of outlines) {
+          const active = selected === site;
+          if (site === roadside) {
+            shape.setOptions({strokeColor: active ? '#b6f2cd' : '#a7bdb2'});
+          } else {
+            shape.setOptions({fillOpacity: active ? .30 : .20, strokeColor: active ? '#b6f2cd' : '#d3e5db'});
+            if (showArea) shape.show(); else shape.hide();
+            marker.setPosition(showArea ? site.label : station.location);
+          }
+          const showDots = site === roadside || !showArea;
+          for (const dot of dots) {
+            if (showDots) dot.marker.show(); else dot.marker.hide();
+            dot.label.setAttribute('aria-pressed', String(active));
+          }
+          label.classList.toggle('is-link-label', showDots);
+          label.setAttribute('aria-pressed', String(active));
+        }
+      }
+
+      function open(site, station, calls) {
+        selected = site;
+        const lineCount = new Set(calls.map(({direction}) => direction.routeId)).size;
+        const metro = station.metroStopIds.map(id => network.rail.get(id)).filter(Boolean);
+        const transfers = metro.length ? '<h3>地铁换乘</h3><p>' + metro.map(stop =>
+          esc(stop.name + ' ' + stop.lineIds.map(id => network.railLines.get(id).name).join('、'))).join('、') + '</p>' : '';
+        const signs = calls.map(({boardable, direction, index, stop}) => {
+          const role = boardable ? (index === 0 ? '发车' : '经停上客') : '终到下客';
+          const {subtitle} = stationParts(stop.name);
+          const context = [stop.kind === 'brt' ? 'BRT 专用站台' : '常规站台', subtitle].filter(Boolean).join(' · ');
+          const sign = stationSign(direction, schedules, {station: stop, index})
+            .replace(/<button class="sign-route"[^>]*>/u, '<div class="sign-route">').replace('</button>', '</div>');
+          return '<div><div class="call-role"><strong>' + role + '</strong>' + esc(context) + '</div>' + sign + '</div>';
+        }).join('');
+        panel.innerHTML = '<h2>' + esc(site.name) + '</h2><p>' + lineCount + ' 条线路</p>' + transfers +
+          '<h3>经停站牌</h3><div class="station-signs">' + signs + '</div>';
+        panel.scrollTop = 0;
+        redraw();
+      }
+
+      function lookAt(site) {
+        visible = site;
+        selected = undefined;
+        panel.innerHTML = site === roadside ? '<p>点圆标或连线，查看同组站位的发车和终到下客信息。</p>' :
+          '<p>点地图上的虚线区域，查看发车和终到下客信息。</p>';
+        buttons.forEach((button, index) => button.setAttribute('aria-pressed', String(sites[index] === site)));
+        const locations = site.border || roadLocations;
+        const lngs = locations.map(([lng]) => lng), lats = locations.map(([, lat]) => lat);
+        const bounds = new A.Bounds([Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]);
+        const [zoom, center] = map.getFitZoomAndCenterByBounds(bounds, [42, 42, 42, 42], 18.6);
+        map.setZoomAndCenter(zoom, center, true);
+        redraw();
+      }
+
+      map.on('zoomend', redraw);
+      map.on('complete', () => {
+        message.hidden = true;
+        if (!visible) lookAt(initialSite);
+      });
+      buttons.forEach((button, index) => button.addEventListener('click', () => lookAt(sites[index])));
+      document.querySelector('#zoomOut').addEventListener('click', () => map.setZoom(Math.max(10, map.getZoom() - 1), true));
+      document.querySelector('#zoomIn').addEventListener('click', () => map.setZoom(Math.min(20, map.getZoom() + 1), true));
+    } catch (error) {
+      console.error(error);
+      message.textContent = '地图暂未加载，请刷新页面。';
+    }
+  </script>
+</body>
+</html>
